@@ -1,0 +1,281 @@
+{
+  "javaRuntime": {
+    "download": "{name} 다운로드 중",
+    "done": "{name} 준비 완료",
+    "check": "{name} 확인 중"
+  },
+  "toolbar": {
+    "create": "인스턴스 만들기",
+    "import": ".mrpack 가져오기",
+    "settings": "설정",
+    "root": "런처 폴더",
+    "console": "콘솔",
+    "accounts": "계정"
+  },
+  "window": {
+    "minimize": "최소화",
+    "maximize": "최대화",
+    "close": "닫기"
+  },
+  "main": {
+    "search": "이름으로 검색",
+    "allGroups": "모든 그룹",
+    "noGroup": "그룹 없음",
+    "noMatches": "결과가 없습니다. 검색어나 필터를 바꾸세요.",
+    "noInstances": "아직 인스턴스가 없습니다. “인스턴스 만들기”를 누르세요.",
+    "count": "인스턴스: {count}"
+  },
+  "sort": {
+    "name": "이름",
+    "lastPlayed": "최근 플레이",
+    "version": "버전순"
+  },
+  "action": {
+    "launch": "플레이",
+    "running": "실행 중",
+    "edit": "인스턴스 편집",
+    "editShort": "편집",
+    "icon": "아이콘 변경",
+    "clone": "복제",
+    "export": ".zip 내보내기",
+    "folder": ".minecraft 폴더"
+  },
+  "common": {
+    "delete": "삭제",
+    "save": "저장",
+    "create": "만들기",
+    "add": "추가",
+    "yes": "예",
+    "no": "아니요",
+    "loading": "불러오는 중…",
+    "chooseFile": "파일 선택",
+    "nothing": "결과가 없습니다.",
+    "auto": "자동"
+  },
+  "unit": {
+    "mb": "{n} MB",
+    "kb": "{n} KB",
+    "playtime": "{hours}시간 {minutes}분"
+  },
+  "side": {
+    "select": "작업을 보려면 인스턴스를 선택하세요."
+  },
+  "status": {
+    "ready": "준비됨",
+    "running": "실행 중: {count}"
+  },
+  "launch": {
+    "already": "이 인스턴스는 이미 실행 중입니다",
+    "failed": "실행 실패",
+    "exitError": "게임이 오류로 종료되었습니다. 콘솔과 충돌 보고서를 확인하세요.",
+    "exitCode": "게임이 코드 {code}(으)로 종료됨"
+  },
+  "file": {
+    "images": "이미지",
+    "modpack": "Modrinth 모드팩"
+  },
+  "clone": {
+    "progress": "인스턴스 복사 중…",
+    "done": "인스턴스를 복제했습니다"
+  },
+  "export": {
+    "done": "인스턴스를 내보냈습니다"
+  },
+  "delete": {
+    "confirmInstance": "“{name}”을(를) 월드, 모드와 함께 삭제할까요? 되돌릴 수 없습니다.",
+    "done": "인스턴스를 삭제했습니다"
+  },
+  "version": {
+    "minecraft": "Minecraft 버전",
+    "fabric": "Fabric Loader 버전",
+    "loader": "모드 로더",
+    "snapshots": "스냅샷 표시",
+    "stable": "{version} (안정)",
+    "noFabric": "이 버전은 Fabric을 지원하지 않습니다",
+    "wait": "버전 목록을 기다려 주세요",
+    "current": "현재: Minecraft {version}, {loader} {loaderVersion}",
+    "sha": "실행 시 SHA-1로 파일을 검사하고 손상된 파일은 다시 받습니다.",
+    "save": "버전 저장",
+    "verify": "파일 검사 후 플레이",
+    "loaderVersion": "로더 버전",
+    "noLoader": "이 Minecraft 버전용 로더가 없습니다"
+  },
+  "modrinth": {
+    "search": "Modrinth 검색",
+    "searching": "검색 중…",
+    "find": "검색",
+    "install": "설치",
+    "packInstalled": "모드팩을 설치했습니다",
+    "selectFirst": "먼저 메인 화면에서 인스턴스를 선택하세요",
+    "installed": "설치됨: {files}",
+    "modPresent": "이미 인스턴스에 있는 모드입니다",
+    "modpacks": "모드팩",
+    "versions": "버전 목록"
+  },
+  "content": {
+    "mods": "모드",
+    "resourcepacks": "리소스 팩",
+    "shaders": "셰이더",
+    "worlds": "월드",
+    "screenshots": "스크린샷"
+  },
+  "create": {
+    "custom": "사용자 지정",
+    "importTab": ".mrpack 가져오기",
+    "catalog": "Modrinth 카탈로그",
+    "defaultName": "내 인스턴스",
+    "optional": "선택 사항",
+    "done": "인스턴스를 만들었습니다"
+  },
+  "field": {
+    "name": "이름",
+    "group": "그룹",
+    "notes": "메모",
+    "instanceName": "인스턴스 이름",
+    "server": "서버 자동 접속",
+    "minRam": "최소 RAM (MB)",
+    "maxRam": "최대 RAM (MB)",
+    "jvmArgs": "JVM 인수"
+  },
+  "import": {
+    "noFile": "선택된 파일 없음",
+    "namePlaceholder": "모드팩의 이름",
+    "button": "가져오기",
+    "pick": ".mrpack 파일을 선택하세요",
+    "done": "모드팩을 가져왔습니다"
+  },
+  "console": {
+    "title": "콘솔",
+    "titleFor": "콘솔: {name}",
+    "all": "전체",
+    "autoscroll": "자동 스크롤",
+    "copy": "복사",
+    "copied": "로그를 복사했습니다"
+  },
+  "edit": {
+    "title": "편집: {name}",
+    "saved": "저장됨",
+    "openFolder": "폴더 열기",
+    "emptyList": "아직 아무것도 없습니다.",
+    "directory": "폴더"
+  },
+  "tab": {
+    "general": "일반",
+    "version": "버전",
+    "settings": "설정",
+    "logs": "로그 및 충돌",
+    "live": "실시간 콘솔",
+    "crash": "충돌 보고서",
+    "interface": "인터페이스"
+  },
+  "crash": {
+    "view": "보기"
+  },
+  "mods": {
+    "enable": "{name} 사용",
+    "confirmDelete": "{name}을(를) 삭제할까요?",
+    "searchInstalled": "설치 항목 검색",
+    "addJar": ".jar 추가",
+    "added": "모드를 추가했습니다",
+    "fromModrinth": "Modrinth에서 설치"
+  },
+  "worlds": {
+    "backup": ".zip 백업",
+    "backupDone": "백업을 만들었습니다",
+    "confirmDelete": "월드 “{name}”을(를) 삭제할까요? 되돌릴 수 없습니다."
+  },
+  "override": {
+    "java": "Java 개별 설정",
+    "ram": "RAM 개별 설정",
+    "args": "JVM 인수 개별 설정"
+  },
+  "accounts": {
+    "title": "계정",
+    "none": "계정 없음",
+    "active": "사용 중",
+    "activate": "사용",
+    "refresh": "토큰 갱신",
+    "refreshed": "토큰을 갱신했습니다",
+    "confirmDelete": "{name} 계정을 삭제할까요?",
+    "empty": "Ely.by 또는 오프라인 계정을 추가하세요.",
+    "added": "계정을 추가했습니다"
+  },
+  "account": {
+    "offline": "오프라인 계정"
+  },
+  "login": {
+    "totpHint": "2FA 사용 시에만",
+    "signIn": "로그인",
+    "login": "아이디 또는 이메일",
+    "password": "비밀번호",
+    "totp": "2FA 코드",
+    "nickname": "닉네임"
+  },
+  "data": {
+    "confirmMove": "런처 데이터(인스턴스, 월드, 계정)를 새 폴더에 복사합니다. 기존 폴더는 남습니다. 이후 런처가 다시 시작됩니다(tauri dev에서는 종료만). 계속할까요?",
+    "moving": "데이터를 옮기는 중입니다. 런처를 닫지 마세요…",
+    "exists": "이 폴더에는 이미 런처 데이터가 있습니다. 열까요? 현재 데이터는 복사되지 않습니다.",
+    "folder": "게임 폴더",
+    "change": "폴더 변경",
+    "reset": "기본값 복원"
+  },
+  "settings": {
+    "title": "전역 설정",
+    "language": "언어",
+    "hide": "게임 중 런처 숨기기",
+    "openConsole": "실행 시 콘솔 열기",
+    "threads": "다운로드 스레드 수",
+    "accent": "강조 색상",
+    "javaTab": "기본 Java",
+    "authlibPath": "authlib-injector.jar 경로",
+    "saved": "설정을 저장했습니다"
+  },
+  "errors": {
+    "javaUnsupported": "{os}({arch})에서는 Java 자동 설치를 지원하지 않습니다",
+    "javaDownload": "{component} 다운로드 실패: {error}",
+    "javaNotAvailable": "Mojang에 이 시스템용 {component}이(가) 없습니다",
+    "corruptFile": "손상된 파일 {path}: {error}",
+    "ramRange": "최소 RAM이 최대 RAM보다 큽니다",
+    "dataDirUnavailable": "게임 폴더 {path}을(를) 사용할 수 없어 임시로 기본 폴더를 씁니다.",
+    "absolutePath": "전체 경로가 필요합니다",
+    "alreadyCurrent": "이미 현재 폴더입니다",
+    "nestedDir": "새 폴더와 현재 폴더는 서로 포함할 수 없습니다",
+    "itemExists": "폴더에 이미 “{item}”이(가) 있습니다. 빈 폴더를 선택하세요",
+    "copyFailed": "{item}을(를) 복사할 수 없습니다: {error}",
+    "closeGame": "먼저 게임을 종료하세요",
+    "incompatible": "{name}에는 Minecraft {mc}({loader})용 릴리스가 없습니다",
+    "noUpdateSource": "업데이트 소스가 설정되지 않았습니다"
+  },
+  "onboarding": {
+    "title": "언어 선택",
+    "continue": "계속"
+  },
+  "play": {
+    "java": "Java 확인 중…",
+    "javaDownload": "Java 다운로드 중…",
+    "libraries": "라이브러리 확인 중…",
+    "start": "Minecraft 시작 중…",
+    "running": "게임 실행 중",
+    "logs": "게임 로그"
+  },
+  "about": {
+    "title": "런처 정보",
+    "updates": "업데이트 확인",
+    "latest": "최신 버전입니다",
+    "newVersion": "{version} 버전을 사용할 수 있습니다"
+  },
+  "theme": {
+    "title": "디자인 선택",
+    "label": "테마",
+    "glass": "유리 효과",
+    "full": "전체",
+    "lite": "간소",
+    "off": "끄기",
+    "resetAccent": "테마 강조색"
+  },
+  "name": {
+    "title": "인스턴스 이름",
+    "folder": "폴더: instances/{folder}",
+    "cancel": "취소"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "toolbar": {
+    "create": "Создать сборку",
+    "import": "Импорт .mrpack",
+    "settings": "Настройки",
+    "root": "Папка лаунчера",
+    "console": "Консоль",
+    "accounts": "Аккаунты"
+  },
+  "window": {
+    "minimize": "Свернуть",
+    "maximize": "Развернуть",
+    "close": "Закрыть"
+  },
+  "main": {
+    "search": "Поиск по названию",
+    "allGroups": "Все группы",
+    "noGroup": "Без группы",
+    "noMatches": "Ничего не найдено. Измените поиск или фильтр.",
+    "noInstances": "Сборок пока нет. Нажмите «Создать сборку».",
+    "count": "Сборок: {count}"
+  },
+  "sort": {
+    "name": "Название",
+    "lastPlayed": "Последний запуск",
+    "version": "По версии"
+  },
+  "action": {
+    "launch": "Играть",
+    "running": "Запущено",
+    "edit": "Изменить сборку",
+    "editShort": "Изменить",
+    "icon": "Сменить значок",
+    "clone": "Клонировать",
+    "export": "Экспорт .zip",
+    "folder": "Папка .minecraft"
+  },
+  "common": {
+    "delete": "Удалить",
+    "save": "Сохранить",
+    "create": "Создать",
+    "add": "Добавить",
+    "yes": "Да",
+    "no": "Нет",
+    "loading": "Загрузка…",
+    "chooseFile": "Выбрать файл",
+    "nothing": "Ничего не найдено.",
+    "auto": "Автоматически"
+  },
+  "unit": {
+    "mb": "{n} МБ",
+    "kb": "{n} КБ",
+    "playtime": "{hours} ч {minutes} мин"
+  },
+  "side": {
+    "select": "Выберите сборку, чтобы увидеть действия."
+  },
+  "status": {
+    "ready": "Готов",
+    "running": "Запущено: {count}"
+  },
+  "launch": {
+    "already": "Эта сборка уже запущена",
+    "failed": "Ошибка запуска",
+    "exitError": "Игра завершилась с ошибкой. Проверьте консоль и отчёты о сбоях.",
+    "exitCode": "игра завершилась с кодом {code}"
+  },
+  "file": {
+    "images": "Изображения",
+    "modpack": "Модпак Modrinth"
+  },
+  "clone": {
+    "progress": "Копирование сборки…",
+    "done": "Сборка клонирована"
+  },
+  "export": {
+    "done": "Сборка экспортирована"
+  },
+  "delete": {
+    "confirmInstance": "Удалить «{name}» вместе с мирами и модами? Это нельзя отменить.",
+    "done": "Сборка удалена"
+  },
+  "version": {
+    "minecraft": "Версия Minecraft",
+    "fabric": "Версия Fabric Loader",
+    "loader": "Загрузчик модов",
+    "snapshots": "Показывать снапшоты",
+    "stable": "{version} (стабильная)",
+    "noFabric": "Fabric недоступен для этой версии",
+    "wait": "Дождитесь списка версий",
+    "current": "Сейчас: Minecraft {version}, {loader} {loaderVersion}",
+    "sha": "Файлы проверяются по SHA-1 при запуске; повреждённые скачиваются заново.",
+    "save": "Сохранить версию",
+    "verify": "Проверить файлы и играть",
+    "loaderVersion": "Версия загрузчика",
+    "noLoader": "Для этой версии Minecraft нет загрузчика"
+  },
+  "modrinth": {
+    "search": "Поиск в Modrinth",
+    "searching": "Поиск…",
+    "find": "Найти",
+    "install": "Установить",
+    "packInstalled": "Модпак установлен",
+    "selectFirst": "Сначала выберите сборку на главном экране",
+    "installed": "Установлено: {files}",
+    "modPresent": "Мод уже есть в сборке",
+    "modpacks": "Модпаки",
+    "versions": "Версии"
+  },
+  "content": {
+    "mods": "Моды",
+    "resourcepacks": "Ресурспаки",
+    "shaders": "Шейдеры",
+    "worlds": "Миры",
+    "screenshots": "Скриншоты"
+  },
+  "create": {
+    "custom": "Своя",
+    "importTab": "Импорт .mrpack",
+    "catalog": "Каталог Modrinth",
+    "defaultName": "Моя сборка",
+    "optional": "Необязательно",
+    "done": "Сборка создана"
+  },
+  "field": {
+    "name": "Название",
+    "group": "Группа",
+    "notes": "Заметки",
+    "instanceName": "Название сборки",
+    "server": "Автоподключение к серверу",
+    "minRam": "Мин. ОЗУ (МБ)",
+    "maxRam": "Макс. ОЗУ (МБ)",
+    "jvmArgs": "Аргументы JVM"
+  },
+  "import": {
+    "noFile": "Файл не выбран",
+    "namePlaceholder": "Название из модпака",
+    "button": "Импортировать",
+    "pick": "Выберите файл .mrpack",
+    "done": "Модпак импортирован"
+  },
+  "console": {
+    "title": "Консоль",
+    "titleFor": "Консоль: {name}",
+    "all": "Все",
+    "autoscroll": "Автопрокрутка",
+    "copy": "Копировать",
+    "copied": "Лог скопирован"
+  },
+  "edit": {
+    "title": "Редактирование: {name}",
+    "saved": "Сохранено",
+    "openFolder": "Открыть папку",
+    "emptyList": "Здесь пока пусто.",
+    "directory": "папка"
+  },
+  "tab": {
+    "general": "Общие",
+    "version": "Версия",
+    "settings": "Настройки",
+    "logs": "Логи и краши",
+    "live": "Живая консоль",
+    "crash": "Отчёты о сбоях",
+    "interface": "Интерфейс"
+  },
+  "crash": {
+    "view": "Открыть"
+  },
+  "mods": {
+    "enable": "Включить {name}",
+    "confirmDelete": "Удалить {name}?",
+    "searchInstalled": "Поиск по установленным",
+    "addJar": "Добавить .jar",
+    "added": "Моды добавлены",
+    "fromModrinth": "Установить из Modrinth"
+  },
+  "worlds": {
+    "backup": "Копия в .zip",
+    "backupDone": "Резервная копия создана",
+    "confirmDelete": "Удалить мир «{name}»? Это нельзя отменить."
+  },
+  "override": {
+    "java": "Своя Java",
+    "ram": "Своя ОЗУ",
+    "args": "Свои аргументы JVM"
+  },
+  "accounts": {
+    "title": "Аккаунты",
+    "none": "Нет аккаунта",
+    "active": "Активен",
+    "activate": "Выбрать",
+    "refresh": "Обновить токен",
+    "refreshed": "Токен обновлён",
+    "confirmDelete": "Удалить аккаунт {name}?",
+    "empty": "Добавьте аккаунт Ely.by или офлайн.",
+    "added": "Аккаунт добавлен"
+  },
+  "account": {
+    "offline": "Офлайн-аккаунт"
+  },
+  "login": {
+    "totpHint": "Только если включена 2FA",
+    "signIn": "Войти",
+    "login": "Логин или email",
+    "password": "Пароль",
+    "totp": "Код 2FA",
+    "nickname": "Никнейм"
+  },
+  "data": {
+    "confirmMove": "Данные лаунчера (сборки, миры, аккаунты) будут скопированы в новую папку. Старая останется. Затем лаунчер перезапустится (в tauri dev только закроется). Продолжить?",
+    "moving": "Перенос данных, не закрывайте лаунчер…",
+    "exists": "В этой папке уже есть данные лаунчера. Открыть её? Текущие данные туда копироваться не будут.",
+    "folder": "Папка игры",
+    "change": "Сменить папку",
+    "reset": "По умолчанию"
+  },
+  "settings": {
+    "title": "Глобальные настройки",
+    "language": "Язык",
+    "hide": "Скрывать лаунчер во время игры",
+    "openConsole": "Открывать консоль при запуске",
+    "threads": "Потоки загрузки",
+    "accent": "Цвет акцента",
+    "javaTab": "Java по умолчанию",
+    "authlibPath": "Путь к authlib-injector.jar",
+    "saved": "Настройки сохранены"
+  },
+  "errors": {
+    "corruptFile": "Повреждённый файл {path}: {error}",
+    "ramRange": "Минимум ОЗУ больше максимума",
+    "dataDirUnavailable": "Папка игры {path} недоступна. Пока используется стандартная.",
+    "absolutePath": "Нужен полный путь",
+    "alreadyCurrent": "Это уже текущая папка",
+    "nestedDir": "Новая папка не может находиться внутри текущей (и наоборот)",
+    "itemExists": "В папке уже есть «{item}». Выберите пустую папку",
+    "copyFailed": "Не удалось скопировать {item}: {error}",
+    "closeGame": "Сначала закройте игру",
+    "incompatible": "У {name} нет релиза для Minecraft {mc} ({loader})",
+    "javaUnsupported": "Автоматическая установка Java не поддерживается на {os} ({arch})",
+    "javaDownload": "Не удалось скачать {component}: {error}",
+    "javaNotAvailable": "У Mojang нет {component} для этой системы",
+    "noUpdateSource": "Источник обновлений не настроен"
+  },
+  "onboarding": {
+    "title": "Выберите язык",
+    "continue": "Продолжить"
+  },
+  "play": {
+    "java": "Проверка Java…",
+    "javaDownload": "Загрузка Java…",
+    "libraries": "Проверка библиотек…",
+    "start": "Запуск Minecraft…",
+    "running": "Игра запущена",
+    "logs": "Логи игры"
+  },
+  "about": {
+    "title": "О лаунчере",
+    "updates": "Проверить обновления",
+    "latest": "У вас последняя версия",
+    "newVersion": "Доступна версия {version}"
+  },
+  "javaRuntime": {
+    "check": "Проверка {name}",
+    "download": "Загрузка {name}",
+    "done": "{name} готова"
+  },
+  "theme": {
+    "title": "Выберите дизайн",
+    "label": "Тема",
+    "glass": "Эффекты стекла",
+    "full": "Полные",
+    "lite": "Облегчённые",
+    "off": "Выключены",
+    "resetAccent": "Акцент темы"
+  },
+  "name": {
+    "title": "Название сборки",
+    "folder": "Папка: instances/{folder}",
+    "cancel": "Отмена"
+  }
+}

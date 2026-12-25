@@ -1,0 +1,281 @@
+{
+  "toolbar": {
+    "create": "Жинақ жасау",
+    "import": ".mrpack импорттау",
+    "settings": "Баптаулар",
+    "root": "Лаунчер қалтасы",
+    "console": "Консоль",
+    "accounts": "Аккаунттар"
+  },
+  "window": {
+    "minimize": "Жию",
+    "maximize": "Жаю",
+    "close": "Жабу"
+  },
+  "main": {
+    "search": "Атауы бойынша іздеу",
+    "allGroups": "Барлық топтар",
+    "noGroup": "Топсыз",
+    "noMatches": "Ештеңе табылмады. Іздеуді немесе сүзгіні өзгертіңіз.",
+    "noInstances": "Әзірге жинақ жоқ. «Жинақ жасау» түймесін басыңыз.",
+    "count": "Жинақ саны: {count}"
+  },
+  "sort": {
+    "name": "Атауы",
+    "lastPlayed": "Соңғы іске қосу",
+    "version": "Нұсқасы бойынша"
+  },
+  "action": {
+    "launch": "Ойнау",
+    "running": "Қосулы",
+    "edit": "Жинақты өзгерту",
+    "editShort": "Өзгерту",
+    "icon": "Белгішені ауыстыру",
+    "clone": "Көшірмесін жасау",
+    "export": ".zip экспорттау",
+    "folder": ".minecraft қалтасы"
+  },
+  "common": {
+    "delete": "Жою",
+    "save": "Сақтау",
+    "create": "Жасау",
+    "add": "Қосу",
+    "yes": "Иә",
+    "no": "Жоқ",
+    "loading": "Жүктелуде…",
+    "chooseFile": "Файл таңдау",
+    "nothing": "Ештеңе табылмады.",
+    "auto": "Автоматты"
+  },
+  "unit": {
+    "mb": "{n} МБ",
+    "kb": "{n} КБ",
+    "playtime": "{hours} сағ {minutes} мин"
+  },
+  "side": {
+    "select": "Әрекеттерді көру үшін жинақты таңдаңыз."
+  },
+  "status": {
+    "ready": "Дайын",
+    "running": "Қосулы: {count}"
+  },
+  "launch": {
+    "already": "Бұл жинақ іске қосулы",
+    "failed": "Іске қосу қатесі",
+    "exitError": "Ойын қатемен аяқталды. Консоль мен ақау есептерін тексеріңіз.",
+    "exitCode": "ойын {code} кодымен аяқталды"
+  },
+  "file": {
+    "images": "Суреттер",
+    "modpack": "Modrinth модпагы"
+  },
+  "clone": {
+    "progress": "Жинақ көшірілуде…",
+    "done": "Жинақ көшірмесі жасалды"
+  },
+  "export": {
+    "done": "Жинақ экспортталды"
+  },
+  "delete": {
+    "confirmInstance": "«{name}» жинағы әлемдері мен модтарымен бірге жойылсын ба? Мұны қайтару мүмкін емес.",
+    "done": "Жинақ жойылды"
+  },
+  "version": {
+    "minecraft": "Minecraft нұсқасы",
+    "fabric": "Fabric Loader нұсқасы",
+    "loader": "Мод жүктегіші",
+    "snapshots": "Снапшоттарды көрсету",
+    "stable": "{version} (тұрақты)",
+    "noFabric": "Бұл нұсқаға Fabric жоқ",
+    "wait": "Нұсқалар тізімін күтіңіз",
+    "current": "Қазір: Minecraft {version}, {loader} {loaderVersion}",
+    "sha": "Файлдар іске қосқанда SHA-1 арқылы тексеріледі; бүлінгендері қайта жүктеледі.",
+    "save": "Нұсқаны сақтау",
+    "verify": "Файлдарды тексеріп ойнау",
+    "loaderVersion": "Жүктегіш нұсқасы",
+    "noLoader": "Бұл Minecraft нұсқасына жүктегіш жоқ"
+  },
+  "modrinth": {
+    "search": "Modrinth-тен іздеу",
+    "searching": "Ізделуде…",
+    "find": "Іздеу",
+    "install": "Орнату",
+    "packInstalled": "Модпак орнатылды",
+    "selectFirst": "Алдымен басты экраннан жинақты таңдаңыз",
+    "installed": "Орнатылды: {files}",
+    "modPresent": "Мод жинақта бар",
+    "modpacks": "Модпактар",
+    "versions": "Нұсқалар"
+  },
+  "content": {
+    "mods": "Модтар",
+    "resourcepacks": "Ресурспактар",
+    "shaders": "Шейдерлер",
+    "worlds": "Әлемдер",
+    "screenshots": "Скриншоттар"
+  },
+  "create": {
+    "custom": "Өз жинағым",
+    "importTab": ".mrpack импорттау",
+    "catalog": "Modrinth каталогы",
+    "defaultName": "Менің жинағым",
+    "optional": "Міндетті емес",
+    "done": "Жинақ жасалды"
+  },
+  "field": {
+    "name": "Атауы",
+    "group": "Тобы",
+    "notes": "Жазбалар",
+    "instanceName": "Жинақ атауы",
+    "server": "Серверге автоқосылу",
+    "minRam": "Мин. жедел жад (МБ)",
+    "maxRam": "Макс. жедел жад (МБ)",
+    "jvmArgs": "JVM аргументтері"
+  },
+  "import": {
+    "noFile": "Файл таңдалмаған",
+    "namePlaceholder": "Атауы модпактан алынады",
+    "button": "Импорттау",
+    "pick": ".mrpack файлын таңдаңыз",
+    "done": "Модпак импортталды"
+  },
+  "console": {
+    "title": "Консоль",
+    "titleFor": "Консоль: {name}",
+    "all": "Барлығы",
+    "autoscroll": "Автоайналдыру",
+    "copy": "Көшіру",
+    "copied": "Журнал көшірілді"
+  },
+  "edit": {
+    "title": "Өзгерту: {name}",
+    "saved": "Сақталды",
+    "openFolder": "Қалтаны ашу",
+    "emptyList": "Әзірге бос.",
+    "directory": "қалта"
+  },
+  "tab": {
+    "general": "Жалпы",
+    "version": "Нұсқа",
+    "settings": "Баптаулар",
+    "logs": "Журналдар мен ақаулар",
+    "live": "Тікелей консоль",
+    "crash": "Ақау есептері",
+    "interface": "Интерфейс"
+  },
+  "crash": {
+    "view": "Қарау"
+  },
+  "mods": {
+    "enable": "{name} қосу",
+    "confirmDelete": "{name} жойылсын ба?",
+    "searchInstalled": "Орнатылғандардан іздеу",
+    "addJar": ".jar қосу",
+    "added": "Модтар қосылды",
+    "fromModrinth": "Modrinth-тен орнату"
+  },
+  "worlds": {
+    "backup": ".zip сақтық көшірме",
+    "backupDone": "Сақтық көшірме жасалды",
+    "confirmDelete": "«{name}» әлемі жойылсын ба? Мұны қайтару мүмкін емес."
+  },
+  "override": {
+    "java": "Өз Java",
+    "ram": "Өз жедел жады",
+    "args": "Өз JVM аргументтері"
+  },
+  "accounts": {
+    "title": "Аккаунттар",
+    "none": "Аккаунт жоқ",
+    "active": "Белсенді",
+    "activate": "Таңдау",
+    "refresh": "Токенді жаңарту",
+    "refreshed": "Токен жаңартылды",
+    "confirmDelete": "{name} аккаунты жойылсын ба?",
+    "empty": "Ely.by немесе офлайн аккаунт қосыңыз.",
+    "added": "Аккаунт қосылды"
+  },
+  "account": {
+    "offline": "Офлайн аккаунт"
+  },
+  "login": {
+    "totpHint": "2FA қосулы болса ғана",
+    "signIn": "Кіру",
+    "login": "Логин немесе email",
+    "password": "Құпиясөз",
+    "totp": "2FA коды",
+    "nickname": "Лақап ат"
+  },
+  "data": {
+    "confirmMove": "Лаунчер деректері (жинақтар, әлемдер, аккаунттар) жаңа қалтаға көшіріледі. Ескісі қалады. Содан кейін лаунчер қайта іске қосылады (tauri dev режимінде тек жабылады). Жалғастыру керек пе?",
+    "moving": "Деректер көшірілуде, лаунчерді жаппаңыз…",
+    "exists": "Бұл қалтада лаунчер деректері бар. Оны ашу керек пе? Қазіргі деректер онда көшірілмейді.",
+    "folder": "Ойын қалтасы",
+    "change": "Қалтаны ауыстыру",
+    "reset": "Әдепкіге қайтару"
+  },
+  "settings": {
+    "title": "Жалпы баптаулар",
+    "language": "Тіл",
+    "hide": "Ойын кезінде лаунчерді жасыру",
+    "openConsole": "Іске қосқанда консольді ашу",
+    "threads": "Жүктеу ағындары",
+    "accent": "Акцент түсі",
+    "javaTab": "Әдепкі Java",
+    "authlibPath": "authlib-injector.jar жолы",
+    "saved": "Баптаулар сақталды"
+  },
+  "errors": {
+    "corruptFile": "Бүлінген файл {path}: {error}",
+    "ramRange": "Ең аз жедел жад ең көбінен артық",
+    "dataDirUnavailable": "{path} ойын қалтасы қолжетімсіз. Әзірге әдепкісі қолданылады.",
+    "absolutePath": "Толық жол керек",
+    "alreadyCurrent": "Бұл қазіргі қалта",
+    "nestedDir": "Жаңа қалта қазіргісінің ішінде бола алмайды (және керісінше)",
+    "itemExists": "Қалтада «{item}» бар. Бос қалта таңдаңыз",
+    "copyFailed": "{item} көшірілмеді: {error}",
+    "closeGame": "Алдымен ойынды жабыңыз",
+    "incompatible": "{name}: Minecraft {mc} ({loader}) үшін релиз жоқ",
+    "javaUnsupported": "{os} ({arch}) жүйесінде Java-ны автоматты орнатуға қолдау жоқ",
+    "javaDownload": "{component} жүктелмеді: {error}",
+    "javaNotAvailable": "Mojang-да бұл жүйеге арналған {component} жоқ",
+    "noUpdateSource": "Жаңарту көзі бапталмаған"
+  },
+  "onboarding": {
+    "title": "Тілді таңдаңыз",
+    "continue": "Жалғастыру"
+  },
+  "play": {
+    "java": "Java тексерілуде…",
+    "javaDownload": "Java жүктелуде…",
+    "libraries": "Кітапханалар тексерілуде…",
+    "start": "Minecraft іске қосылуда…",
+    "running": "Ойын қосулы",
+    "logs": "Ойын журналы"
+  },
+  "about": {
+    "title": "Лаунчер туралы",
+    "updates": "Жаңартуларды тексеру",
+    "latest": "Сізде соңғы нұсқа",
+    "newVersion": "{version} нұсқасы қолжетімді"
+  },
+  "javaRuntime": {
+    "check": "{name} тексерілуде",
+    "download": "{name} жүктелуде",
+    "done": "{name} дайын"
+  },
+  "theme": {
+    "title": "Дизайнды таңдаңыз",
+    "label": "Тақырып",
+    "glass": "Шыны әсерлері",
+    "full": "Толық",
+    "lite": "Жеңіл",
+    "off": "Өшірулі",
+    "resetAccent": "Тақырып акценті"
+  },
+  "name": {
+    "title": "Жинақ атауы",
+    "folder": "Қалта: instances/{folder}",
+    "cancel": "Бас тарту"
+  }
+}

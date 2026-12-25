@@ -1,0 +1,281 @@
+{
+  "javaRuntime": {
+    "download": "正在下载 {name}",
+    "done": "{name} 已就绪",
+    "check": "正在检查 {name}"
+  },
+  "toolbar": {
+    "create": "创建实例",
+    "import": "导入 .mrpack",
+    "settings": "设置",
+    "root": "启动器文件夹",
+    "console": "控制台",
+    "accounts": "账户"
+  },
+  "window": {
+    "minimize": "最小化",
+    "maximize": "最大化",
+    "close": "关闭"
+  },
+  "main": {
+    "search": "按名称搜索",
+    "allGroups": "所有分组",
+    "noGroup": "未分组",
+    "noMatches": "未找到结果。请更改搜索或筛选条件。",
+    "noInstances": "还没有实例。请点击“创建实例”。",
+    "count": "实例：{count}"
+  },
+  "sort": {
+    "name": "名称",
+    "lastPlayed": "最近游玩",
+    "version": "按版本"
+  },
+  "action": {
+    "launch": "启动",
+    "running": "运行中",
+    "edit": "编辑实例",
+    "editShort": "编辑",
+    "icon": "更换图标",
+    "clone": "克隆",
+    "export": "导出 .zip",
+    "folder": ".minecraft 文件夹"
+  },
+  "common": {
+    "delete": "删除",
+    "save": "保存",
+    "create": "创建",
+    "add": "添加",
+    "yes": "是",
+    "no": "否",
+    "loading": "加载中…",
+    "chooseFile": "选择文件",
+    "nothing": "未找到结果。",
+    "auto": "自动"
+  },
+  "unit": {
+    "mb": "{n} MB",
+    "kb": "{n} KB",
+    "playtime": "{hours}小时{minutes}分钟"
+  },
+  "side": {
+    "select": "选择一个实例以查看操作。"
+  },
+  "status": {
+    "ready": "就绪",
+    "running": "运行中：{count}"
+  },
+  "launch": {
+    "already": "该实例已在运行",
+    "failed": "启动失败",
+    "exitError": "游戏异常退出。请查看控制台和崩溃报告。",
+    "exitCode": "游戏以代码 {code} 退出"
+  },
+  "file": {
+    "images": "图片",
+    "modpack": "Modrinth 整合包"
+  },
+  "clone": {
+    "progress": "正在复制实例…",
+    "done": "实例已克隆"
+  },
+  "export": {
+    "done": "实例已导出"
+  },
+  "delete": {
+    "confirmInstance": "删除“{name}”及其世界和模组？此操作无法撤销。",
+    "done": "实例已删除"
+  },
+  "version": {
+    "minecraft": "Minecraft 版本",
+    "fabric": "Fabric Loader 版本",
+    "loader": "模组加载器",
+    "snapshots": "显示快照版",
+    "stable": "{version}（稳定版）",
+    "noFabric": "此版本没有可用的 Fabric",
+    "wait": "请等待版本列表加载",
+    "current": "当前：Minecraft {version}，{loader} {loaderVersion}",
+    "sha": "启动时用 SHA-1 校验文件，损坏的文件会重新下载。",
+    "save": "保存版本",
+    "verify": "校验文件并启动",
+    "loaderVersion": "加载器版本",
+    "noLoader": "此 Minecraft 版本没有可用的加载器"
+  },
+  "modrinth": {
+    "search": "搜索 Modrinth",
+    "searching": "搜索中…",
+    "find": "搜索",
+    "install": "安装",
+    "packInstalled": "整合包已安装",
+    "selectFirst": "请先在主界面选择实例",
+    "installed": "已安装：{files}",
+    "modPresent": "该模组已在实例中",
+    "modpacks": "整合包",
+    "versions": "版本列表"
+  },
+  "content": {
+    "mods": "模组",
+    "resourcepacks": "资源包",
+    "shaders": "光影",
+    "worlds": "世界",
+    "screenshots": "截图"
+  },
+  "create": {
+    "custom": "自定义",
+    "importTab": "导入 .mrpack",
+    "catalog": "Modrinth 目录",
+    "defaultName": "我的实例",
+    "optional": "可选",
+    "done": "实例已创建"
+  },
+  "field": {
+    "name": "名称",
+    "group": "分组",
+    "notes": "备注",
+    "instanceName": "实例名称",
+    "server": "自动连接服务器",
+    "minRam": "最小 RAM (MB)",
+    "maxRam": "最大 RAM (MB)",
+    "jvmArgs": "JVM 参数"
+  },
+  "import": {
+    "noFile": "未选择文件",
+    "namePlaceholder": "使用整合包名称",
+    "button": "导入",
+    "pick": "请选择 .mrpack 文件",
+    "done": "整合包已导入"
+  },
+  "console": {
+    "title": "控制台",
+    "titleFor": "控制台：{name}",
+    "all": "全部",
+    "autoscroll": "自动滚动",
+    "copy": "复制",
+    "copied": "日志已复制"
+  },
+  "edit": {
+    "title": "编辑：{name}",
+    "saved": "已保存",
+    "openFolder": "打开文件夹",
+    "emptyList": "这里还是空的。",
+    "directory": "文件夹"
+  },
+  "tab": {
+    "general": "常规",
+    "version": "版本",
+    "settings": "设置",
+    "logs": "日志与崩溃",
+    "live": "实时控制台",
+    "crash": "崩溃报告",
+    "interface": "界面"
+  },
+  "crash": {
+    "view": "查看"
+  },
+  "mods": {
+    "enable": "启用 {name}",
+    "confirmDelete": "删除 {name}？",
+    "searchInstalled": "搜索已安装",
+    "addJar": "添加 .jar",
+    "added": "模组已添加",
+    "fromModrinth": "从 Modrinth 安装"
+  },
+  "worlds": {
+    "backup": "备份为 .zip",
+    "backupDone": "备份已创建",
+    "confirmDelete": "删除世界“{name}”？此操作无法撤销。"
+  },
+  "override": {
+    "java": "单独设置 Java",
+    "ram": "单独设置 RAM",
+    "args": "单独设置 JVM 参数"
+  },
+  "accounts": {
+    "title": "账户",
+    "none": "无账户",
+    "active": "当前",
+    "activate": "启用",
+    "refresh": "刷新令牌",
+    "refreshed": "令牌已刷新",
+    "confirmDelete": "删除账户 {name}？",
+    "empty": "请添加 Ely.by 账户或离线账户。",
+    "added": "账户已添加"
+  },
+  "account": {
+    "offline": "离线账户"
+  },
+  "login": {
+    "totpHint": "仅在启用 2FA 时填写",
+    "signIn": "登录",
+    "login": "用户名或邮箱",
+    "password": "密码",
+    "totp": "2FA 验证码",
+    "nickname": "游戏昵称"
+  },
+  "data": {
+    "confirmMove": "启动器数据（实例、世界、账户）将复制到新文件夹，原文件夹保留。之后启动器会重启（tauri dev 模式下仅关闭）。是否继续？",
+    "moving": "正在迁移数据，请勿关闭启动器…",
+    "exists": "该文件夹已有启动器数据。要打开吗？当前数据不会复制过去。",
+    "folder": "游戏文件夹",
+    "change": "更改文件夹",
+    "reset": "恢复默认"
+  },
+  "settings": {
+    "title": "全局设置",
+    "language": "语言",
+    "hide": "游戏时隐藏启动器",
+    "openConsole": "启动时打开控制台",
+    "threads": "下载线程数",
+    "accent": "强调色",
+    "javaTab": "默认 Java",
+    "authlibPath": "authlib-injector.jar 路径",
+    "saved": "设置已保存"
+  },
+  "errors": {
+    "javaUnsupported": "{os}（{arch}）不支持自动安装 Java",
+    "javaDownload": "无法下载 {component}：{error}",
+    "javaNotAvailable": "Mojang 没有适用于此系统的 {component}",
+    "corruptFile": "文件损坏 {path}：{error}",
+    "ramRange": "最小 RAM 超过了最大 RAM",
+    "dataDirUnavailable": "游戏文件夹 {path} 不可用，暂时使用默认文件夹。",
+    "absolutePath": "需要完整路径",
+    "alreadyCurrent": "这已经是当前文件夹",
+    "nestedDir": "新旧文件夹不能互相嵌套",
+    "itemExists": "文件夹中已有“{item}”，请选择空文件夹",
+    "copyFailed": "无法复制 {item}：{error}",
+    "closeGame": "请先关闭游戏",
+    "incompatible": "{name} 没有适用于 Minecraft {mc}（{loader}）的正式版",
+    "noUpdateSource": "尚未配置更新源"
+  },
+  "onboarding": {
+    "title": "选择语言",
+    "continue": "继续"
+  },
+  "play": {
+    "java": "正在检查 Java…",
+    "javaDownload": "正在下载 Java…",
+    "libraries": "正在检查依赖库…",
+    "start": "正在启动 Minecraft…",
+    "running": "游戏运行中",
+    "logs": "游戏日志"
+  },
+  "about": {
+    "title": "关于",
+    "updates": "检查更新",
+    "latest": "已是最新版本",
+    "newVersion": "有新版本 {version}"
+  },
+  "theme": {
+    "title": "选择外观",
+    "label": "主题",
+    "glass": "玻璃效果",
+    "full": "完整",
+    "lite": "轻量",
+    "off": "关闭",
+    "resetAccent": "使用主题强调色"
+  },
+  "name": {
+    "title": "实例名称",
+    "folder": "文件夹：instances/{folder}",
+    "cancel": "取消"
+  }
+}

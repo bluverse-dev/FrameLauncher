@@ -1,0 +1,281 @@
+{
+  "javaRuntime": {
+    "download": "Pobieranie {name}",
+    "done": "{name} gotowa",
+    "check": "Sprawdzanie {name}"
+  },
+  "toolbar": {
+    "create": "Utwórz instancję",
+    "import": "Importuj .mrpack",
+    "settings": "Ustawienia",
+    "root": "Folder launchera",
+    "console": "Konsola",
+    "accounts": "Konta"
+  },
+  "window": {
+    "minimize": "Minimalizuj",
+    "maximize": "Maksymalizuj",
+    "close": "Zamknij"
+  },
+  "main": {
+    "search": "Szukaj po nazwie",
+    "allGroups": "Wszystkie grupy",
+    "noGroup": "Bez grupy",
+    "noMatches": "Nic nie znaleziono. Zmień wyszukiwanie lub filtr.",
+    "noInstances": "Brak instancji. Kliknij „Utwórz instancję”.",
+    "count": "Instancje: {count}"
+  },
+  "sort": {
+    "name": "Nazwa",
+    "lastPlayed": "Ostatnio grane",
+    "version": "Wg wersji"
+  },
+  "action": {
+    "launch": "Graj",
+    "running": "Uruchomiona",
+    "edit": "Edytuj instancję",
+    "editShort": "Edytuj",
+    "icon": "Zmień ikonę",
+    "clone": "Klonuj",
+    "export": "Eksportuj .zip",
+    "folder": "Folder .minecraft"
+  },
+  "common": {
+    "delete": "Usuń",
+    "save": "Zapisz",
+    "create": "Utwórz",
+    "add": "Dodaj",
+    "yes": "Tak",
+    "no": "Nie",
+    "loading": "Ładowanie…",
+    "chooseFile": "Wybierz plik",
+    "nothing": "Nic nie znaleziono.",
+    "auto": "Automatycznie"
+  },
+  "unit": {
+    "mb": "{n} MB",
+    "kb": "{n} KB",
+    "playtime": "{hours} godz. {minutes} min"
+  },
+  "side": {
+    "select": "Wybierz instancję, aby zobaczyć akcje."
+  },
+  "status": {
+    "ready": "Gotowy",
+    "running": "Uruchomione: {count}"
+  },
+  "launch": {
+    "already": "Ta instancja już działa",
+    "failed": "Uruchomienie nieudane",
+    "exitError": "Gra zakończyła się błędem. Sprawdź konsolę i raporty awarii.",
+    "exitCode": "gra zakończyła się z kodem {code}"
+  },
+  "file": {
+    "images": "Obrazy",
+    "modpack": "Paczka modów Modrinth"
+  },
+  "clone": {
+    "progress": "Kopiowanie instancji…",
+    "done": "Sklonowano instancję"
+  },
+  "export": {
+    "done": "Wyeksportowano instancję"
+  },
+  "delete": {
+    "confirmInstance": "Usunąć „{name}” wraz ze światami i modami? Tego nie można cofnąć.",
+    "done": "Usunięto instancję"
+  },
+  "version": {
+    "minecraft": "Wersja Minecraft",
+    "fabric": "Wersja Fabric Loader",
+    "loader": "Loader",
+    "snapshots": "Pokaż snapshoty",
+    "stable": "{version} (stabilna)",
+    "noFabric": "Fabric nie jest dostępny dla tej wersji",
+    "wait": "Poczekaj na listę wersji",
+    "current": "Obecnie: Minecraft {version}, {loader} {loaderVersion}",
+    "sha": "Przy uruchomieniu pliki są sprawdzane SHA-1, a uszkodzone pobierane ponownie.",
+    "save": "Zapisz wersję",
+    "verify": "Sprawdź pliki i graj",
+    "loaderVersion": "Wersja loadera",
+    "noLoader": "Brak loadera dla tej wersji Minecraft"
+  },
+  "modrinth": {
+    "search": "Szukaj na Modrinth",
+    "searching": "Szukanie…",
+    "find": "Szukaj",
+    "install": "Zainstaluj",
+    "packInstalled": "Zainstalowano paczkę modów",
+    "selectFirst": "Najpierw wybierz instancję na ekranie głównym",
+    "installed": "Zainstalowano: {files}",
+    "modPresent": "Mod jest już w instancji",
+    "modpacks": "Paczki modów",
+    "versions": "Wersje"
+  },
+  "content": {
+    "mods": "Mody",
+    "resourcepacks": "Paczki zasobów",
+    "shaders": "Shadery",
+    "worlds": "Światy",
+    "screenshots": "Zrzuty ekranu"
+  },
+  "create": {
+    "custom": "Własna",
+    "importTab": "Import .mrpack",
+    "catalog": "Katalog Modrinth",
+    "defaultName": "Moja instancja",
+    "optional": "Opcjonalnie",
+    "done": "Utworzono instancję"
+  },
+  "field": {
+    "name": "Nazwa",
+    "group": "Grupa",
+    "notes": "Notatki",
+    "instanceName": "Nazwa instancji",
+    "server": "Automatyczne łączenie z serwerem",
+    "minRam": "Min. RAM (MB)",
+    "maxRam": "Maks. RAM (MB)",
+    "jvmArgs": "Argumenty JVM"
+  },
+  "import": {
+    "noFile": "Nie wybrano pliku",
+    "namePlaceholder": "Nazwa z paczki modów",
+    "button": "Importuj",
+    "pick": "Wybierz plik .mrpack",
+    "done": "Zaimportowano paczkę modów"
+  },
+  "console": {
+    "title": "Konsola",
+    "titleFor": "Konsola: {name}",
+    "all": "Wszystkie",
+    "autoscroll": "Autoprzewijanie",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano log"
+  },
+  "edit": {
+    "title": "Edycja: {name}",
+    "saved": "Zapisano",
+    "openFolder": "Otwórz folder",
+    "emptyList": "Na razie pusto.",
+    "directory": "folder"
+  },
+  "tab": {
+    "general": "Ogólne",
+    "version": "Wersja",
+    "settings": "Ustawienia",
+    "logs": "Logi i awarie",
+    "live": "Konsola na żywo",
+    "crash": "Raporty awarii",
+    "interface": "Interfejs"
+  },
+  "crash": {
+    "view": "Podgląd"
+  },
+  "mods": {
+    "enable": "Włącz {name}",
+    "confirmDelete": "Usunąć {name}?",
+    "searchInstalled": "Szukaj w zainstalowanych",
+    "addJar": "Dodaj .jar",
+    "added": "Dodano mody",
+    "fromModrinth": "Zainstaluj z Modrinth"
+  },
+  "worlds": {
+    "backup": "Kopia do .zip",
+    "backupDone": "Utworzono kopię",
+    "confirmDelete": "Usunąć świat „{name}”? Tego nie można cofnąć."
+  },
+  "override": {
+    "java": "Własna Java",
+    "ram": "Własna ilość RAM",
+    "args": "Własne argumenty JVM"
+  },
+  "accounts": {
+    "title": "Konta",
+    "none": "Brak konta",
+    "active": "Aktywne",
+    "activate": "Aktywuj",
+    "refresh": "Odśwież token",
+    "refreshed": "Odświeżono token",
+    "confirmDelete": "Usunąć konto {name}?",
+    "empty": "Dodaj konto Ely.by lub offline.",
+    "added": "Dodano konto"
+  },
+  "account": {
+    "offline": "Konto offline"
+  },
+  "login": {
+    "totpHint": "Tylko przy włączonym 2FA",
+    "signIn": "Zaloguj się",
+    "login": "Login lub e-mail",
+    "password": "Hasło",
+    "totp": "Kod 2FA",
+    "nickname": "Nick"
+  },
+  "data": {
+    "confirmMove": "Dane launchera (instancje, światy, konta) zostaną skopiowane do nowego folderu. Stary pozostanie. Potem launcher uruchomi się ponownie (w tauri dev tylko się zamknie). Kontynuować?",
+    "moving": "Przenoszenie danych, nie zamykaj launchera…",
+    "exists": "Ten folder zawiera już dane launchera. Otworzyć je? Obecne dane nie zostaną tam skopiowane.",
+    "folder": "Folder gry",
+    "change": "Zmień folder",
+    "reset": "Przywróć domyślny"
+  },
+  "settings": {
+    "title": "Ustawienia globalne",
+    "language": "Język",
+    "hide": "Ukryj launcher podczas gry",
+    "openConsole": "Otwieraj konsolę przy starcie",
+    "threads": "Wątki pobierania",
+    "accent": "Kolor akcentu",
+    "javaTab": "Domyślna Java",
+    "authlibPath": "Ścieżka do authlib-injector.jar",
+    "saved": "Zapisano ustawienia"
+  },
+  "errors": {
+    "javaUnsupported": "Automatyczna instalacja Javy nie jest obsługiwana na {os} ({arch})",
+    "javaDownload": "Nie udało się pobrać {component}: {error}",
+    "javaNotAvailable": "Mojang nie ma {component} dla tego systemu",
+    "corruptFile": "Uszkodzony plik {path}: {error}",
+    "ramRange": "Minimalna ilość RAM przekracza maksymalną",
+    "dataDirUnavailable": "Folder gry {path} jest niedostępny. Tymczasowo używany jest domyślny.",
+    "absolutePath": "Wymagana jest pełna ścieżka",
+    "alreadyCurrent": "To już jest bieżący folder",
+    "nestedDir": "Nowy folder nie może być wewnątrz bieżącego (ani odwrotnie)",
+    "itemExists": "Folder zawiera już „{item}”. Wybierz pusty folder",
+    "copyFailed": "Nie udało się skopiować {item}: {error}",
+    "closeGame": "Najpierw zamknij grę",
+    "incompatible": "{name} nie ma wydania dla Minecraft {mc} ({loader})",
+    "noUpdateSource": "Źródło aktualizacji nie jest skonfigurowane"
+  },
+  "onboarding": {
+    "title": "Wybierz język",
+    "continue": "Dalej"
+  },
+  "play": {
+    "java": "Sprawdzanie Javy…",
+    "javaDownload": "Pobieranie Javy…",
+    "libraries": "Sprawdzanie bibliotek…",
+    "start": "Uruchamianie Minecraft…",
+    "running": "Gra uruchomiona",
+    "logs": "Logi gry"
+  },
+  "about": {
+    "title": "O programie",
+    "updates": "Sprawdź aktualizacje",
+    "latest": "Masz najnowszą wersję",
+    "newVersion": "Dostępna jest wersja {version}"
+  },
+  "theme": {
+    "title": "Wybierz wygląd",
+    "label": "Motyw",
+    "glass": "Efekty szkła",
+    "full": "Pełne",
+    "lite": "Lekkie",
+    "off": "Wyłączone",
+    "resetAccent": "Akcent motywu"
+  },
+  "name": {
+    "title": "Nazwa instancji",
+    "folder": "Folder: instances/{folder}",
+    "cancel": "Anuluj"
+  }
+}

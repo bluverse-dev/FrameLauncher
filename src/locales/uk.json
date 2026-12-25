@@ -1,0 +1,286 @@
+{
+  "javaRuntime": {
+    "download": "Завантаження {name}",
+    "done": "{name} готова",
+    "check": "Перевірка {name}"
+  },
+  "toolbar": {
+    "create": "Створити збірку",
+    "import": "Імпорт .mrpack",
+    "settings": "Налаштування",
+    "root": "Папка лаунчера",
+    "console": "Консоль",
+    "accounts": "Акаунти",
+    "modrinth": "Modrinth"
+  },
+  "window": {
+    "minimize": "Згорнути",
+    "maximize": "Розгорнути",
+    "close": "Закрити"
+  },
+  "main": {
+    "search": "Пошук за назвою",
+    "allGroups": "Усі групи",
+    "noGroup": "Без групи",
+    "noMatches": "Нічого не знайдено. Змініть пошук або фільтр.",
+    "noInstances": "Ще немає збірок. Натисніть «Створити збірку».",
+    "count": "Збірок: {count}"
+  },
+  "sort": {
+    "name": "Назва",
+    "lastPlayed": "Нещодавно зіграні",
+    "version": "За версією"
+  },
+  "action": {
+    "launch": "Запустити",
+    "running": "Виконується",
+    "edit": "Редагувати збірку",
+    "editShort": "Редагувати",
+    "icon": "Змінити іконку",
+    "clone": "Клонувати",
+    "export": "Експортувати .zip",
+    "folder": "Папка .minecraft"
+  },
+  "common": {
+    "delete": "Видалити",
+    "save": "Зберегти",
+    "create": "Створити",
+    "add": "Додати",
+    "yes": "Так",
+    "no": "Ні",
+    "loading": "Завантаження…",
+    "chooseFile": "Вибрати файл",
+    "nothing": "Нічого не знайдено.",
+    "auto": "Автоматично"
+  },
+  "unit": {
+    "mb": "{n} МБ",
+    "kb": "{n} КБ",
+    "playtime": "{hours} год {minutes} хв"
+  },
+  "side": {
+    "select": "Виберіть збірку, щоб побачити дії з нею."
+  },
+  "status": {
+    "ready": "Готовий",
+    "running": "Запущено: {count}"
+  },
+  "launch": {
+    "already": "Ця збірка вже запущена",
+    "failed": "Запуск не вдався",
+    "exitError": "Гра завершилася з помилкою. Перевірте консоль і crash-репорти.",
+    "exitCode": "гра завершилася з кодом {code}"
+  },
+  "file": {
+    "images": "Зображення",
+    "modpack": "Модпак Modrinth"
+  },
+  "clone": {
+    "progress": "Копіюю збірку…",
+    "done": "Збірку склоновано"
+  },
+  "export": {
+    "done": "Збірку експортовано"
+  },
+  "delete": {
+    "confirmInstance": "Видалити «{name}» разом зі світами та модами? Це незворотно.",
+    "done": "Збірку видалено"
+  },
+  "version": {
+    "minecraft": "Версія Minecraft",
+    "fabric": "Версія Fabric Loader",
+    "loader": "Лоадер",
+    "snapshots": "Показувати снапшоти",
+    "stable": "{version} (стабільна)",
+    "noFabric": "Для цієї версії немає Fabric",
+    "wait": "Дочекайтеся списку версій",
+    "current": "Зараз: Minecraft {version}, {loader} {loaderVersion}",
+    "sha": "Під час запуску файли перевіряються за SHA-1, а пошкоджені завантажуються знову.",
+    "save": "Зберегти версію",
+    "verify": "Перевірити файли й запустити",
+    "loaderVersion": "Версія лоадера",
+    "noLoader": "Для цієї версії Minecraft немає лоадера"
+  },
+  "modrinth": {
+    "search": "Пошук на Modrinth",
+    "searching": "Шукаю…",
+    "find": "Знайти",
+    "install": "Встановити",
+    "packInstalled": "Модпак встановлено",
+    "selectFirst": "Спершу виберіть збірку на головному екрані",
+    "installed": "Встановлено: {files}",
+    "modPresent": "Мод уже є у збірці",
+    "modpacks": "Модпаки",
+    "versions": "Версії",
+    "target": "Збірка"
+  },
+  "content": {
+    "mods": "Моди",
+    "resourcepacks": "Ресурспаки",
+    "shaders": "Шейдери",
+    "worlds": "Світи",
+    "screenshots": "Скріншоти",
+    "addFiles": "Додати .zip",
+    "dropHint": "Перетягніть .zip-файли в це вікно",
+    "added": "Файли додано"
+  },
+  "create": {
+    "custom": "Власний",
+    "importTab": "Імпорт .mrpack",
+    "catalog": "Каталог Modrinth",
+    "defaultName": "Моя збірка",
+    "optional": "Необов’язково",
+    "done": "Збірку створено"
+  },
+  "field": {
+    "name": "Назва",
+    "group": "Група",
+    "notes": "Нотатки",
+    "instanceName": "Назва збірки",
+    "server": "Автопідключення до сервера",
+    "minRam": "Мін. RAM (МБ)",
+    "maxRam": "Макс. RAM (МБ)",
+    "jvmArgs": "JVM-аргументи"
+  },
+  "import": {
+    "noFile": "Файл не вибрано",
+    "namePlaceholder": "Назва з модпаку",
+    "button": "Імпортувати",
+    "pick": "Виберіть файл .mrpack",
+    "done": "Модпак імпортовано"
+  },
+  "console": {
+    "title": "Консоль",
+    "titleFor": "Консоль: {name}",
+    "all": "Всі",
+    "autoscroll": "Автоскрол",
+    "copy": "Копіювати",
+    "copied": "Лог скопійовано"
+  },
+  "edit": {
+    "title": "Редагування: {name}",
+    "saved": "Збережено",
+    "openFolder": "Відкрити папку",
+    "emptyList": "Тут поки порожньо.",
+    "directory": "тека"
+  },
+  "tab": {
+    "general": "Загальне",
+    "version": "Версія",
+    "settings": "Налаштування",
+    "logs": "Логи та Crash Log",
+    "live": "Жива консоль",
+    "crash": "Crash-репорти",
+    "interface": "Інтерфейс"
+  },
+  "crash": {
+    "view": "Переглянути"
+  },
+  "mods": {
+    "enable": "Увімкнути {name}",
+    "confirmDelete": "Видалити {name}?",
+    "searchInstalled": "Пошук у встановлених",
+    "addJar": "Додати .jar",
+    "added": "Моди додано",
+    "fromModrinth": "Встановити з Modrinth"
+  },
+  "worlds": {
+    "backup": "Бекап у .zip",
+    "backupDone": "Бекап створено",
+    "confirmDelete": "Видалити світ «{name}»? Це незворотно."
+  },
+  "override": {
+    "java": "Власна Java",
+    "ram": "Власний обсяг RAM",
+    "args": "Власні JVM-аргументи"
+  },
+  "accounts": {
+    "title": "Акаунти",
+    "none": "Немає акаунта",
+    "active": "Активний",
+    "activate": "Активувати",
+    "refresh": "Оновити токен",
+    "refreshed": "Токен оновлено",
+    "confirmDelete": "Видалити акаунт {name}?",
+    "empty": "Додайте акаунт Ely.by або офлайн-акаунт.",
+    "added": "Акаунт додано"
+  },
+  "account": {
+    "offline": "Офлайн-акаунт"
+  },
+  "login": {
+    "totpHint": "Лише якщо ввімкнено 2FA",
+    "signIn": "Увійти",
+    "login": "Логін або email",
+    "password": "Пароль",
+    "totp": "Код 2FA",
+    "nickname": "Нікнейм"
+  },
+  "data": {
+    "confirmMove": "Дані лаунчера (збірки, світи, акаунти) буде скопійовано в нову папку. Стара залишиться на місці. Після цього лаунчер перезапуститься (у режимі tauri dev лише закриється). Продовжити?",
+    "moving": "Переношу дані, не закривайте лаунчер…",
+    "exists": "У цій папці вже є дані лаунчера. Відкрити їх? Поточні дані туди не копіюватимуться.",
+    "folder": "Папка гри",
+    "change": "Змінити папку",
+    "reset": "Повернути стандартну"
+  },
+  "settings": {
+    "title": "Глобальні налаштування",
+    "language": "Мова",
+    "hide": "Ховати лаунчер під час гри",
+    "openConsole": "Відкривати консоль при запуску",
+    "threads": "Потоків завантаження",
+    "accent": "Акцентний колір",
+    "javaTab": "Java за замовчуванням",
+    "authlibPath": "Шлях до authlib-injector.jar",
+    "saved": "Налаштування збережено"
+  },
+  "errors": {
+    "javaUnsupported": "Автоматичне встановлення Java не підтримується на {os} ({arch})",
+    "javaDownload": "Не вдалося завантажити {component}: {error}",
+    "javaNotAvailable": "У Mojang немає {component} для цієї системи",
+    "corruptFile": "Пошкоджений файл {path}: {error}",
+    "ramRange": "Мінімальний обсяг RAM перевищує максимальний",
+    "dataDirUnavailable": "Папка гри {path} недоступна. Тимчасово використовується стандартна.",
+    "absolutePath": "Потрібен повний шлях",
+    "alreadyCurrent": "Це вже поточна папка",
+    "nestedDir": "Нова папка не може бути всередині поточної (або навпаки)",
+    "itemExists": "У папці вже є «{item}». Виберіть порожню папку",
+    "copyFailed": "Не вдалося скопіювати {item}: {error}",
+    "closeGame": "Спершу закрийте гру",
+    "incompatible": "Несумісно з поточним інстансом: {name} не має релізу для Minecraft {mc} ({loader})",
+    "noUpdateSource": "Джерело оновлень не налаштоване"
+  },
+  "onboarding": {
+    "title": "Виберіть мову",
+    "continue": "Продовжити"
+  },
+  "play": {
+    "java": "Перевірка Java…",
+    "javaDownload": "Завантаження Java…",
+    "libraries": "Перевірка бібліотек…",
+    "start": "Запуск Minecraft…",
+    "running": "Гра запущена",
+    "logs": "Логи гри"
+  },
+  "about": {
+    "title": "Про лаунчер",
+    "updates": "Перевірити оновлення",
+    "latest": "У вас остання версія",
+    "newVersion": "Доступна версія {version}"
+  },
+  "theme": {
+    "title": "Виберіть дизайн",
+    "label": "Тема",
+    "glass": "Ефекти скла",
+    "full": "Повні",
+    "lite": "Полегшені",
+    "off": "Вимкнені",
+    "resetAccent": "Акцент теми"
+  },
+  "name": {
+    "title": "Назва збірки",
+    "folder": "Папка: instances/{folder}",
+    "cancel": "Скасувати"
+  }
+}

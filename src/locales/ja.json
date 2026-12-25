@@ -1,0 +1,281 @@
+{
+  "javaRuntime": {
+    "download": "{name} をダウンロード中",
+    "done": "{name} の準備完了",
+    "check": "{name} を確認中"
+  },
+  "toolbar": {
+    "create": "インスタンス作成",
+    "import": ".mrpackをインポート",
+    "settings": "設定",
+    "root": "ランチャーフォルダー",
+    "console": "コンソール",
+    "accounts": "アカウント"
+  },
+  "window": {
+    "minimize": "最小化",
+    "maximize": "最大化",
+    "close": "閉じる"
+  },
+  "main": {
+    "search": "名前で検索",
+    "allGroups": "すべてのグループ",
+    "noGroup": "グループなし",
+    "noMatches": "見つかりません。検索条件を変えてください。",
+    "noInstances": "インスタンスがありません。「インスタンス作成」を押してください。",
+    "count": "インスタンス: {count}"
+  },
+  "sort": {
+    "name": "名前",
+    "lastPlayed": "最近プレイ",
+    "version": "バージョン順"
+  },
+  "action": {
+    "launch": "プレイ",
+    "running": "実行中",
+    "edit": "インスタンスを編集",
+    "editShort": "編集",
+    "icon": "アイコン変更",
+    "clone": "複製",
+    "export": ".zipで書き出し",
+    "folder": ".minecraftフォルダー"
+  },
+  "common": {
+    "delete": "削除",
+    "save": "保存",
+    "create": "作成",
+    "add": "追加",
+    "yes": "はい",
+    "no": "いいえ",
+    "loading": "読み込み中…",
+    "chooseFile": "ファイルを選択",
+    "nothing": "見つかりません。",
+    "auto": "自動"
+  },
+  "unit": {
+    "mb": "{n} MB",
+    "kb": "{n} KB",
+    "playtime": "{hours}時間{minutes}分"
+  },
+  "side": {
+    "select": "インスタンスを選ぶと操作が表示されます。"
+  },
+  "status": {
+    "ready": "準備完了",
+    "running": "実行中: {count}"
+  },
+  "launch": {
+    "already": "このインスタンスは実行中です",
+    "failed": "起動に失敗しました",
+    "exitError": "ゲームがエラーで終了しました。コンソールとクラッシュレポートを確認してください。",
+    "exitCode": "ゲームがコード {code} で終了しました"
+  },
+  "file": {
+    "images": "画像",
+    "modpack": "Modrinth Modパック"
+  },
+  "clone": {
+    "progress": "インスタンスを複製中…",
+    "done": "複製しました"
+  },
+  "export": {
+    "done": "書き出しました"
+  },
+  "delete": {
+    "confirmInstance": "「{name}」をワールドとModごと削除しますか？元に戻せません。",
+    "done": "削除しました"
+  },
+  "version": {
+    "minecraft": "Minecraftのバージョン",
+    "fabric": "Fabric Loaderのバージョン",
+    "loader": "Modローダー",
+    "snapshots": "スナップショットを表示",
+    "stable": "{version}（安定版）",
+    "noFabric": "このバージョン用のFabricはありません",
+    "wait": "バージョン一覧をお待ちください",
+    "current": "現在: Minecraft {version}、{loader} {loaderVersion}",
+    "sha": "起動時にSHA-1で検証し、破損ファイルは再ダウンロードします。",
+    "save": "バージョンを保存",
+    "verify": "ファイルを検証してプレイ",
+    "loaderVersion": "ローダーのバージョン",
+    "noLoader": "この Minecraft バージョン向けのローダーはありません"
+  },
+  "modrinth": {
+    "search": "Modrinthを検索",
+    "searching": "検索中…",
+    "find": "検索",
+    "install": "インストール",
+    "packInstalled": "Modパックをインストールしました",
+    "selectFirst": "先にメイン画面でインスタンスを選んでください",
+    "installed": "インストール済み: {files}",
+    "modPresent": "このModは導入済みです",
+    "modpacks": "Modパック",
+    "versions": "バージョン一覧"
+  },
+  "content": {
+    "mods": "Mod",
+    "resourcepacks": "リソースパック",
+    "shaders": "シェーダー",
+    "worlds": "ワールド",
+    "screenshots": "スクリーンショット"
+  },
+  "create": {
+    "custom": "カスタム",
+    "importTab": ".mrpackをインポート",
+    "catalog": "Modrinthカタログ",
+    "defaultName": "マイインスタンス",
+    "optional": "任意",
+    "done": "作成しました"
+  },
+  "field": {
+    "name": "名前",
+    "group": "グループ",
+    "notes": "メモ",
+    "instanceName": "インスタンス名",
+    "server": "サーバーに自動接続",
+    "minRam": "最小RAM (MB)",
+    "maxRam": "最大RAM (MB)",
+    "jvmArgs": "JVM引数"
+  },
+  "import": {
+    "noFile": "ファイル未選択",
+    "namePlaceholder": "Modパックの名前",
+    "button": "インポート",
+    "pick": ".mrpackファイルを選んでください",
+    "done": "Modパックをインポートしました"
+  },
+  "console": {
+    "title": "コンソール",
+    "titleFor": "コンソール: {name}",
+    "all": "すべて",
+    "autoscroll": "自動スクロール",
+    "copy": "コピー",
+    "copied": "ログをコピーしました"
+  },
+  "edit": {
+    "title": "編集: {name}",
+    "saved": "保存しました",
+    "openFolder": "フォルダーを開く",
+    "emptyList": "まだ何もありません。",
+    "directory": "フォルダー"
+  },
+  "tab": {
+    "general": "一般",
+    "version": "バージョン",
+    "settings": "設定",
+    "logs": "ログとクラッシュ",
+    "live": "ライブコンソール",
+    "crash": "クラッシュレポート",
+    "interface": "インターフェース"
+  },
+  "crash": {
+    "view": "表示"
+  },
+  "mods": {
+    "enable": "{name}を有効化",
+    "confirmDelete": "{name}を削除しますか？",
+    "searchInstalled": "導入済みを検索",
+    "addJar": ".jarを追加",
+    "added": "Modを追加しました",
+    "fromModrinth": "Modrinthからインストール"
+  },
+  "worlds": {
+    "backup": ".zipにバックアップ",
+    "backupDone": "バックアップしました",
+    "confirmDelete": "ワールド「{name}」を削除しますか？元に戻せません。"
+  },
+  "override": {
+    "java": "Javaを個別指定",
+    "ram": "RAMを個別指定",
+    "args": "JVM引数を個別指定"
+  },
+  "accounts": {
+    "title": "アカウント",
+    "none": "アカウントなし",
+    "active": "使用中",
+    "activate": "使用する",
+    "refresh": "トークンを更新",
+    "refreshed": "更新しました",
+    "confirmDelete": "アカウント{name}を削除しますか？",
+    "empty": "Ely.byかオフラインのアカウントを追加してください。",
+    "added": "追加しました"
+  },
+  "account": {
+    "offline": "オフラインアカウント"
+  },
+  "login": {
+    "totpHint": "2FA有効時のみ",
+    "signIn": "ログイン",
+    "login": "ユーザー名またはメール",
+    "password": "パスワード",
+    "totp": "2FAコード",
+    "nickname": "プレイヤー名"
+  },
+  "data": {
+    "confirmMove": "ランチャーのデータ（インスタンス、ワールド、アカウント）を新しいフォルダーにコピーします。元のフォルダーは残ります。その後再起動します（tauri devでは終了のみ）。続けますか？",
+    "moving": "データを移行中です。閉じないでください…",
+    "exists": "このフォルダーには既にデータがあります。開きますか？現在のデータはコピーされません。",
+    "folder": "ゲームフォルダー",
+    "change": "フォルダーを変更",
+    "reset": "既定に戻す"
+  },
+  "settings": {
+    "title": "全体設定",
+    "language": "言語",
+    "hide": "プレイ中はランチャーを隠す",
+    "openConsole": "起動時にコンソールを開く",
+    "threads": "ダウンロードスレッド数",
+    "accent": "アクセントカラー",
+    "javaTab": "既定のJava",
+    "authlibPath": "authlib-injector.jarのパス",
+    "saved": "設定を保存しました"
+  },
+  "errors": {
+    "javaUnsupported": "{os}（{arch}）では Java の自動インストールに対応していません",
+    "javaDownload": "{component} をダウンロードできません: {error}",
+    "javaNotAvailable": "このシステム向けの {component} は Mojang にありません",
+    "corruptFile": "破損したファイル {path}: {error}",
+    "ramRange": "最小RAMが最大RAMを超えています",
+    "dataDirUnavailable": "ゲームフォルダー{path}を使用できません。一時的に既定を使います。",
+    "absolutePath": "絶対パスが必要です",
+    "alreadyCurrent": "すでに現在のフォルダーです",
+    "nestedDir": "新旧フォルダーを入れ子にはできません",
+    "itemExists": "フォルダーに「{item}」があります。空のフォルダーを選んでください",
+    "copyFailed": "{item}をコピーできません: {error}",
+    "closeGame": "先にゲームを終了してください",
+    "incompatible": "{name} には Minecraft {mc}（{loader}）向けのリリースがありません",
+    "noUpdateSource": "更新元が設定されていません"
+  },
+  "onboarding": {
+    "title": "言語を選択",
+    "continue": "続行"
+  },
+  "play": {
+    "java": "Java を確認中…",
+    "javaDownload": "Java をダウンロード中…",
+    "libraries": "ライブラリを確認中…",
+    "start": "Minecraft を起動中…",
+    "running": "ゲーム実行中",
+    "logs": "ゲームログ"
+  },
+  "about": {
+    "title": "このランチャーについて",
+    "updates": "更新を確認",
+    "latest": "最新バージョンです",
+    "newVersion": "バージョン {version} が利用できます"
+  },
+  "theme": {
+    "title": "デザインを選択",
+    "label": "テーマ",
+    "glass": "ガラス効果",
+    "full": "フル",
+    "lite": "軽量",
+    "off": "オフ",
+    "resetAccent": "テーマのアクセント色"
+  },
+  "name": {
+    "title": "インスタンス名",
+    "folder": "フォルダー: instances/{folder}",
+    "cancel": "キャンセル"
+  }
+}

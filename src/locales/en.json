@@ -1,0 +1,286 @@
+{
+  "javaRuntime": {
+    "download": "Downloading {name}",
+    "done": "{name} is ready",
+    "check": "Checking {name}"
+  },
+  "toolbar": {
+    "create": "Create instance",
+    "import": "Import .mrpack",
+    "settings": "Settings",
+    "root": "Launcher folder",
+    "console": "Console",
+    "accounts": "Accounts",
+    "modrinth": "Modrinth"
+  },
+  "window": {
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "close": "Close"
+  },
+  "main": {
+    "search": "Search by name",
+    "allGroups": "All groups",
+    "noGroup": "No group",
+    "noMatches": "Nothing found. Change the search or filter.",
+    "noInstances": "No instances yet. Click “Create instance”.",
+    "count": "Instances: {count}"
+  },
+  "sort": {
+    "name": "Name",
+    "lastPlayed": "Last played",
+    "version": "By version"
+  },
+  "action": {
+    "launch": "Play",
+    "running": "Running",
+    "edit": "Edit instance",
+    "editShort": "Edit",
+    "icon": "Change icon",
+    "clone": "Clone",
+    "export": "Export .zip",
+    "folder": ".minecraft folder"
+  },
+  "common": {
+    "delete": "Delete",
+    "save": "Save",
+    "create": "Create",
+    "add": "Add",
+    "yes": "Yes",
+    "no": "No",
+    "loading": "Loading…",
+    "chooseFile": "Choose file",
+    "nothing": "Nothing found.",
+    "auto": "Automatic"
+  },
+  "unit": {
+    "mb": "{n} MB",
+    "kb": "{n} KB",
+    "playtime": "{hours} h {minutes} min"
+  },
+  "side": {
+    "select": "Select an instance to see its actions."
+  },
+  "status": {
+    "ready": "Ready",
+    "running": "Running: {count}"
+  },
+  "launch": {
+    "already": "This instance is already running",
+    "failed": "Launch failed",
+    "exitError": "The game exited with an error. Check the console and crash reports.",
+    "exitCode": "the game exited with code {code}"
+  },
+  "file": {
+    "images": "Images",
+    "modpack": "Modrinth modpack"
+  },
+  "clone": {
+    "progress": "Copying instance…",
+    "done": "Instance cloned"
+  },
+  "export": {
+    "done": "Instance exported"
+  },
+  "delete": {
+    "confirmInstance": "Delete “{name}” with its worlds and mods? This cannot be undone.",
+    "done": "Instance deleted"
+  },
+  "version": {
+    "minecraft": "Minecraft version",
+    "fabric": "Fabric Loader version",
+    "loader": "Mod loader",
+    "snapshots": "Show snapshots",
+    "stable": "{version} (stable)",
+    "noFabric": "Fabric is not available for this version",
+    "wait": "Wait for the version list",
+    "current": "Current: Minecraft {version}, {loader} {loaderVersion}",
+    "sha": "Files are verified by SHA-1 at launch; damaged ones are downloaded again.",
+    "save": "Save version",
+    "verify": "Verify files and play",
+    "loaderVersion": "Loader version",
+    "noLoader": "No loader versions for this Minecraft version"
+  },
+  "modrinth": {
+    "search": "Search Modrinth",
+    "searching": "Searching…",
+    "find": "Search",
+    "install": "Install",
+    "packInstalled": "Modpack installed",
+    "selectFirst": "Select an instance on the main screen first",
+    "installed": "Installed: {files}",
+    "modPresent": "The mod is already in the instance",
+    "modpacks": "Modpacks",
+    "versions": "Versions",
+    "target": "Instance"
+  },
+  "content": {
+    "mods": "Mods",
+    "resourcepacks": "Resource Packs",
+    "shaders": "Shaders",
+    "worlds": "Worlds",
+    "screenshots": "Screenshots",
+    "addFiles": "Add .zip",
+    "dropHint": "Drag .zip files into this window",
+    "added": "Files added"
+  },
+  "create": {
+    "custom": "Custom",
+    "importTab": "Import .mrpack",
+    "catalog": "Modrinth catalog",
+    "defaultName": "My instance",
+    "optional": "Optional",
+    "done": "Instance created"
+  },
+  "field": {
+    "name": "Name",
+    "group": "Group",
+    "notes": "Notes",
+    "instanceName": "Instance name",
+    "server": "Auto-connect to server",
+    "minRam": "Min RAM (MB)",
+    "maxRam": "Max RAM (MB)",
+    "jvmArgs": "JVM arguments"
+  },
+  "import": {
+    "noFile": "No file selected",
+    "namePlaceholder": "Name from the modpack",
+    "button": "Import",
+    "pick": "Choose a .mrpack file",
+    "done": "Modpack imported"
+  },
+  "console": {
+    "title": "Console",
+    "titleFor": "Console: {name}",
+    "all": "All",
+    "autoscroll": "Auto-scroll",
+    "copy": "Copy",
+    "copied": "Log copied"
+  },
+  "edit": {
+    "title": "Editing: {name}",
+    "saved": "Saved",
+    "openFolder": "Open folder",
+    "emptyList": "Nothing here yet.",
+    "directory": "folder"
+  },
+  "tab": {
+    "general": "General",
+    "version": "Version",
+    "settings": "Settings",
+    "logs": "Logs & Crash Log",
+    "live": "Live console",
+    "crash": "Crash reports",
+    "interface": "Interface"
+  },
+  "crash": {
+    "view": "View"
+  },
+  "mods": {
+    "enable": "Enable {name}",
+    "confirmDelete": "Delete {name}?",
+    "searchInstalled": "Search installed",
+    "addJar": "Add .jar",
+    "added": "Mods added",
+    "fromModrinth": "Install from Modrinth"
+  },
+  "worlds": {
+    "backup": "Back up to .zip",
+    "backupDone": "Backup created",
+    "confirmDelete": "Delete the world “{name}”? This cannot be undone."
+  },
+  "override": {
+    "java": "Override Java",
+    "ram": "Override RAM",
+    "args": "Override JVM arguments"
+  },
+  "accounts": {
+    "title": "Accounts",
+    "none": "No account",
+    "active": "Active",
+    "activate": "Activate",
+    "refresh": "Refresh token",
+    "refreshed": "Token refreshed",
+    "confirmDelete": "Delete the account {name}?",
+    "empty": "Add an Ely.by or offline account.",
+    "added": "Account added"
+  },
+  "account": {
+    "offline": "Offline Account"
+  },
+  "login": {
+    "totpHint": "Only if 2FA is enabled",
+    "signIn": "Sign in",
+    "login": "Username or email",
+    "password": "Password",
+    "totp": "2FA code",
+    "nickname": "Username"
+  },
+  "data": {
+    "confirmMove": "Launcher data (instances, worlds, accounts) will be copied to the new folder. The old one stays. The launcher will then restart (in tauri dev it only closes). Continue?",
+    "moving": "Moving data, do not close the launcher…",
+    "exists": "This folder already contains launcher data. Open it? Current data will not be copied there.",
+    "folder": "Game folder",
+    "change": "Change folder",
+    "reset": "Restore default"
+  },
+  "settings": {
+    "title": "Global settings",
+    "language": "Language",
+    "hide": "Hide launcher while playing",
+    "openConsole": "Open console on launch",
+    "threads": "Download threads",
+    "accent": "Accent color",
+    "javaTab": "Default Java",
+    "authlibPath": "Path to authlib-injector.jar",
+    "saved": "Settings saved"
+  },
+  "errors": {
+    "javaUnsupported": "Automatic Java is not supported on {os} ({arch})",
+    "javaDownload": "Could not download {component}: {error}",
+    "javaNotAvailable": "Mojang has no {component} for this system",
+    "corruptFile": "Corrupted file {path}: {error}",
+    "ramRange": "Minimum RAM exceeds maximum RAM",
+    "dataDirUnavailable": "Game folder {path} is unavailable. Using the default one for now.",
+    "absolutePath": "A full path is required",
+    "alreadyCurrent": "This is already the current folder",
+    "nestedDir": "The new folder cannot be inside the current one (or vice versa)",
+    "itemExists": "The folder already contains “{item}”. Choose an empty folder",
+    "copyFailed": "Could not copy {item}: {error}",
+    "closeGame": "Close the game first",
+    "incompatible": "{name} has no release for Minecraft {mc} ({loader})",
+    "noUpdateSource": "The update source is not configured"
+  },
+  "onboarding": {
+    "title": "Choose your language",
+    "continue": "Continue"
+  },
+  "play": {
+    "java": "Checking Java…",
+    "javaDownload": "Downloading Java…",
+    "libraries": "Checking libraries…",
+    "start": "Starting Minecraft…",
+    "running": "Game running",
+    "logs": "Game logs"
+  },
+  "about": {
+    "title": "About",
+    "updates": "Check for updates",
+    "latest": "You have the latest version",
+    "newVersion": "Version {version} is available"
+  },
+  "theme": {
+    "title": "Choose a design",
+    "label": "Theme",
+    "glass": "Glass effects",
+    "full": "Full",
+    "lite": "Lite",
+    "off": "Off",
+    "resetAccent": "Use theme accent"
+  },
+  "name": {
+    "title": "Instance name",
+    "folder": "Folder: instances/{folder}",
+    "cancel": "Cancel"
+  }
+}

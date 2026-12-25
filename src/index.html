@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FrameLauncher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="titlebar" data-tauri-drag-region>
+    <div class="brand" data-tauri-drag-region>
+      <img src="icon.svg" alt="" data-tauri-drag-region><span data-tauri-drag-region>FrameLauncher</span>
+    </div>
+    <div class="badge" id="status" data-tauri-drag-region>Готовий</div>
+    <div class="win">
+      <button id="account-chip" class="chip" title="Акаунти"></button>
+      <button id="win-min" class="winbtn" title="Згорнути" aria-label="Згорнути">_</button>
+      <button id="win-max" class="winbtn" title="Розгорнути" aria-label="Розгорнути">□</button>
+      <button id="win-close" class="winbtn close" title="Закрити" aria-label="Закрити">✕</button>
+    </div>
+  </header>
+
+  <nav class="toolbar">
+    <button data-action="create" data-icon="plus">Створити збірку</button>
+    <button data-action="import" data-icon="import">Імпорт .mrpack</button>
+    <button data-action="modrinth" data-icon="box">Modrinth</button>
+    <button data-action="settings" data-icon="gear">Налаштування</button>
+    <button data-action="root" data-icon="folder">Папка лаунчера</button>
+    <button data-action="console" data-icon="terminal">Консоль</button>
+    <span class="grow"></span>
+    <button data-action="accounts" data-icon="user">Акаунти</button>
+  </nav>
+
+  <div class="filters">
+    <input id="search" type="search" placeholder="Пошук за назвою" aria-label="Пошук за назвою">
+    <select id="group-filter" aria-label="Група"></select>
+    <select id="sort" aria-label="Сортування">
+      <option value="name">Назва</option>
+      <option value="last_played">Останній запуск</option>
+      <option value="mc_version">Версія MC</option>
+    </select>
+  </div>
+
+  <main class="workspace">
+    <section id="grid" class="scroll" aria-label="Збірки"></section>
+    <aside id="side" class="scroll"></aside>
+  </main>
+
+  <footer class="statusbar">
+    <progress id="progress" max="1" value="0" hidden></progress>
+    <span id="progress-text" class="ellipsis"></span>
+    <span class="grow"></span>
+    <span id="count"></span>
+    <span class="version-badge">v1.0.0</span>
+    <button data-action="console" class="small">Консоль</button>
+  </footer>
+
+  <div id="menu" class="menu" hidden></div>
+  <div id="toasts" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

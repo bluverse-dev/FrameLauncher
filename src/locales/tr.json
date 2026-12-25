@@ -1,0 +1,281 @@
+{
+  "javaRuntime": {
+    "download": "{name} indiriliyor",
+    "done": "{name} hazır",
+    "check": "{name} denetleniyor"
+  },
+  "toolbar": {
+    "create": "Kurulum oluştur",
+    "import": ".mrpack içe aktar",
+    "settings": "Ayarlar",
+    "root": "Launcher klasörü",
+    "console": "Konsol",
+    "accounts": "Hesaplar"
+  },
+  "window": {
+    "minimize": "Küçült",
+    "maximize": "Büyüt",
+    "close": "Kapat"
+  },
+  "main": {
+    "search": "Ada göre ara",
+    "allGroups": "Tüm gruplar",
+    "noGroup": "Grupsuz",
+    "noMatches": "Sonuç yok. Aramayı veya filtreyi değiştirin.",
+    "noInstances": "Henüz kurulum yok. “Kurulum oluştur”a tıklayın.",
+    "count": "Kurulum: {count}"
+  },
+  "sort": {
+    "name": "Ad",
+    "lastPlayed": "Son oynanan",
+    "version": "Sürüme göre"
+  },
+  "action": {
+    "launch": "Oyna",
+    "running": "Çalışıyor",
+    "edit": "Kurulumu düzenle",
+    "editShort": "Düzenle",
+    "icon": "Simgeyi değiştir",
+    "clone": "Kopyala",
+    "export": ".zip olarak dışa aktar",
+    "folder": ".minecraft klasörü"
+  },
+  "common": {
+    "delete": "Sil",
+    "save": "Kaydet",
+    "create": "Oluştur",
+    "add": "Ekle",
+    "yes": "Evet",
+    "no": "Hayır",
+    "loading": "Yükleniyor…",
+    "chooseFile": "Dosya seç",
+    "nothing": "Sonuç yok.",
+    "auto": "Otomatik"
+  },
+  "unit": {
+    "mb": "{n} MB",
+    "kb": "{n} KB",
+    "playtime": "{hours} sa {minutes} dk"
+  },
+  "side": {
+    "select": "İşlemler için bir kurulum seçin."
+  },
+  "status": {
+    "ready": "Hazır",
+    "running": "Çalışan: {count}"
+  },
+  "launch": {
+    "already": "Bu kurulum zaten çalışıyor",
+    "failed": "Başlatılamadı",
+    "exitError": "Oyun hatayla kapandı. Konsolu ve çökme raporlarını kontrol edin.",
+    "exitCode": "oyun {code} koduyla kapandı"
+  },
+  "file": {
+    "images": "Görseller",
+    "modpack": "Modrinth mod paketi"
+  },
+  "clone": {
+    "progress": "Kurulum kopyalanıyor…",
+    "done": "Kurulum kopyalandı"
+  },
+  "export": {
+    "done": "Kurulum dışa aktarıldı"
+  },
+  "delete": {
+    "confirmInstance": "“{name}” dünyaları ve modlarıyla silinsin mi? Bu geri alınamaz.",
+    "done": "Kurulum silindi"
+  },
+  "version": {
+    "minecraft": "Minecraft sürümü",
+    "fabric": "Fabric Loader sürümü",
+    "loader": "Mod yükleyici",
+    "snapshots": "Snapshot’ları göster",
+    "stable": "{version} (kararlı)",
+    "noFabric": "Bu sürüm için Fabric yok",
+    "wait": "Sürüm listesini bekleyin",
+    "current": "Şu an: Minecraft {version}, {loader} {loaderVersion}",
+    "sha": "Başlatırken dosyalar SHA-1 ile doğrulanır, bozuk olanlar yeniden indirilir.",
+    "save": "Sürümü kaydet",
+    "verify": "Dosyaları doğrula ve oyna",
+    "loaderVersion": "Yükleyici sürümü",
+    "noLoader": "Bu Minecraft sürümü için yükleyici yok"
+  },
+  "modrinth": {
+    "search": "Modrinth’te ara",
+    "searching": "Aranıyor…",
+    "find": "Ara",
+    "install": "Kur",
+    "packInstalled": "Mod paketi kuruldu",
+    "selectFirst": "Önce ana ekranda bir kurulum seçin",
+    "installed": "Kuruldu: {files}",
+    "modPresent": "Mod zaten kurulumda",
+    "modpacks": "Mod paketleri",
+    "versions": "Sürümler"
+  },
+  "content": {
+    "mods": "Modlar",
+    "resourcepacks": "Kaynak paketleri",
+    "shaders": "Gölgelendiriciler",
+    "worlds": "Dünyalar",
+    "screenshots": "Ekran görüntüleri"
+  },
+  "create": {
+    "custom": "Özel",
+    "importTab": ".mrpack içe aktar",
+    "catalog": "Modrinth kataloğu",
+    "defaultName": "Kurulumum",
+    "optional": "İsteğe bağlı",
+    "done": "Kurulum oluşturuldu"
+  },
+  "field": {
+    "name": "Ad",
+    "group": "Grup",
+    "notes": "Notlar",
+    "instanceName": "Kurulum adı",
+    "server": "Sunucuya otomatik bağlan",
+    "minRam": "Min. RAM (MB)",
+    "maxRam": "Maks. RAM (MB)",
+    "jvmArgs": "JVM argümanları"
+  },
+  "import": {
+    "noFile": "Dosya seçilmedi",
+    "namePlaceholder": "Mod paketindeki ad",
+    "button": "İçe aktar",
+    "pick": "Bir .mrpack dosyası seçin",
+    "done": "Mod paketi içe aktarıldı"
+  },
+  "console": {
+    "title": "Konsol",
+    "titleFor": "Konsol: {name}",
+    "all": "Tümü",
+    "autoscroll": "Otomatik kaydır",
+    "copy": "Kopyala",
+    "copied": "Günlük kopyalandı"
+  },
+  "edit": {
+    "title": "Düzenleniyor: {name}",
+    "saved": "Kaydedildi",
+    "openFolder": "Klasörü aç",
+    "emptyList": "Burada henüz bir şey yok.",
+    "directory": "klasör"
+  },
+  "tab": {
+    "general": "Genel",
+    "version": "Sürüm",
+    "settings": "Ayarlar",
+    "logs": "Günlükler ve çökmeler",
+    "live": "Canlı konsol",
+    "crash": "Çökme raporları",
+    "interface": "Arayüz"
+  },
+  "crash": {
+    "view": "Görüntüle"
+  },
+  "mods": {
+    "enable": "{name} etkinleştir",
+    "confirmDelete": "{name} silinsin mi?",
+    "searchInstalled": "Kurulularda ara",
+    "addJar": ".jar ekle",
+    "added": "Modlar eklendi",
+    "fromModrinth": "Modrinth’ten kur"
+  },
+  "worlds": {
+    "backup": ".zip yedeği al",
+    "backupDone": "Yedek oluşturuldu",
+    "confirmDelete": "“{name}” dünyası silinsin mi? Bu geri alınamaz."
+  },
+  "override": {
+    "java": "Özel Java",
+    "ram": "Özel RAM",
+    "args": "Özel JVM argümanları"
+  },
+  "accounts": {
+    "title": "Hesaplar",
+    "none": "Hesap yok",
+    "active": "Etkin",
+    "activate": "Etkinleştir",
+    "refresh": "Belirteci yenile",
+    "refreshed": "Belirteç yenilendi",
+    "confirmDelete": "{name} hesabı silinsin mi?",
+    "empty": "Ely.by veya çevrimdışı hesap ekleyin.",
+    "added": "Hesap eklendi"
+  },
+  "account": {
+    "offline": "Çevrimdışı hesap"
+  },
+  "login": {
+    "totpHint": "Yalnızca 2FA açıksa",
+    "signIn": "Giriş yap",
+    "login": "Kullanıcı adı veya e-posta",
+    "password": "Şifre",
+    "totp": "2FA kodu",
+    "nickname": "Oyuncu adı"
+  },
+  "data": {
+    "confirmMove": "Launcher verileri (kurulumlar, dünyalar, hesaplar) yeni klasöre kopyalanacak. Eskisi kalır. Ardından launcher yeniden başlar (tauri dev’de yalnızca kapanır). Devam edilsin mi?",
+    "moving": "Veriler taşınıyor, launcher’ı kapatmayın…",
+    "exists": "Bu klasörde zaten launcher verisi var. Açılsın mı? Mevcut veriler kopyalanmaz.",
+    "folder": "Oyun klasörü",
+    "change": "Klasörü değiştir",
+    "reset": "Varsayılana dön"
+  },
+  "settings": {
+    "title": "Genel ayarlar",
+    "language": "Dil",
+    "hide": "Oyun sırasında launcher’ı gizle",
+    "openConsole": "Başlatınca konsolu aç",
+    "threads": "İndirme iş parçacığı",
+    "accent": "Vurgu rengi",
+    "javaTab": "Varsayılan Java",
+    "authlibPath": "authlib-injector.jar yolu",
+    "saved": "Ayarlar kaydedildi"
+  },
+  "errors": {
+    "javaUnsupported": "{os} ({arch}) üzerinde otomatik Java desteklenmiyor",
+    "javaDownload": "{component} indirilemedi: {error}",
+    "javaNotAvailable": "Mojang bu sistem için {component} sunmuyor",
+    "corruptFile": "Bozuk dosya {path}: {error}",
+    "ramRange": "Minimum RAM, maksimumdan büyük",
+    "dataDirUnavailable": "{path} klasörüne erişilemiyor. Şimdilik varsayılan kullanılıyor.",
+    "absolutePath": "Tam yol gerekli",
+    "alreadyCurrent": "Bu zaten geçerli klasör",
+    "nestedDir": "Yeni klasör mevcut klasörün içinde olamaz (veya tersi)",
+    "itemExists": "Klasörde zaten “{item}” var. Boş bir klasör seçin",
+    "copyFailed": "{item} kopyalanamadı: {error}",
+    "closeGame": "Önce oyunu kapatın",
+    "incompatible": "{name} için Minecraft {mc} ({loader}) kararlı sürümü yok",
+    "noUpdateSource": "Güncelleme kaynağı yapılandırılmamış"
+  },
+  "onboarding": {
+    "title": "Dilinizi seçin",
+    "continue": "Devam et"
+  },
+  "play": {
+    "java": "Java denetleniyor…",
+    "javaDownload": "Java indiriliyor…",
+    "libraries": "Kitaplıklar denetleniyor…",
+    "start": "Minecraft başlatılıyor…",
+    "running": "Oyun çalışıyor",
+    "logs": "Oyun günlükleri"
+  },
+  "about": {
+    "title": "Hakkında",
+    "updates": "Güncellemeleri denetle",
+    "latest": "En son sürümü kullanıyorsunuz",
+    "newVersion": "{version} sürümü mevcut"
+  },
+  "theme": {
+    "title": "Tasarım seçin",
+    "label": "Tema",
+    "glass": "Cam efektleri",
+    "full": "Tam",
+    "lite": "Hafif",
+    "off": "Kapalı",
+    "resetAccent": "Tema vurgu rengi"
+  },
+  "name": {
+    "title": "Profil adı",
+    "folder": "Klasör: instances/{folder}",
+    "cancel": "İptal"
+  }
+}
