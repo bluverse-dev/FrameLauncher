@@ -1,0 +1,14 @@
+.tabs, .row { flex-wrap: wrap; }
+.tabs button, .split nav button, #side button, [data-action] {
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  white-space: normal;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.item > button { flex: 0 0 auto; }
+.item > .grow, .field, .split > .pane { min-width: 0; }
+.check { align-items: flex-start; }
+#menu button { white-space: nowrap; }
+#account-chip span, #status { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
