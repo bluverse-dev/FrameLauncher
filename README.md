@@ -32,14 +32,14 @@ Zero ads. Zero telemetry. Zero bloat.
 
 | Home Screen | Modrinth Browser |
 | :---: | :---: |
-| ![Main Menu](https://github.com/user-attachments/assets/757ebf6c-9061-4d2c-b88c-65f7f8f61606) | ![Modrinth Hub](https://github.com/user-attachments/assets/8a7d927d-0586-4624-9b29-a16a5647e528) |
+| ![Main Menu](https://github.com/user-attachments/assets/7f548efe-b97c-469e-bd28-13b5bd52bac2) | ![Modrinth Hub](https://github.com/user-attachments/assets/52f847b0-d600-4ae8-b864-28f2d0c547ef) |
 
 ---
 
 ## 🚀 Installation
 
 1. Go to the [**Releases**](https://github.com/bluverse-dev/FrameLauncher/releases/latest) page.
-2. Download **`FrameLauncher_1.0.0_x64_en-US.msi`** (recommended) or the portable `.zip` archive.
+2. Download **latest .msi release** (recommended) or .exe.
 3. Run the installer and launch **FrameLauncher**.
 
 ### Security & Antivirus Notice
