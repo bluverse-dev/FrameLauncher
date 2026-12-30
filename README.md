@@ -2,7 +2,7 @@
 
 # FrameLauncher
 
-**A lightweight, fast, and clean Minecraft launcher built with Rust and Tauri v2.**
+**A lightweight, fast, and clean Minecraft launcher built with Rust and Tauri v2.** 
 
 Zero ads. Zero telemetry. Zero bloat.
 
