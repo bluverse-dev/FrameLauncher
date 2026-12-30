@@ -9,7 +9,7 @@ Zero ads. Zero telemetry. Zero bloat.
 [![GitHub release](https://img.shields.io/github/v/release/bluverse-dev/FrameLauncher?style=flat-square&color=38bdf8)](https://github.com/bluverse-dev/FrameLauncher/releases)
 [![License](https://img.shields.io/github/license/bluverse-dev/FrameLauncher?style=flat-square&color=64748b)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0ea5e9?style=flat-square)]()
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F51%20Clean-22c55e?style=flat-square)](https://www.virustotal.com/gui/file/bf709b8664652c3d1f8a13577796e246d51c6f98be65be24f5d9017def060587)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F60%20Clean-22c55e?style=flat-square)](https://www.virustotal.com/gui/file/31f6d2eb0fdcc2cbde92eacd42fb551777a9cb099fbe42b5e7de1294526f1b2d)
 
 [Download Latest Release](https://github.com/bluverse-dev/FrameLauncher/releases/latest) • [Report a Bug](https://github.com/bluverse-dev/FrameLauncher/issues)
 
