@@ -1,0 +1,378 @@
+{
+  "javaRuntime": {
+    "download": "{name} wird heruntergeladen",
+    "done": "{name} ist bereit",
+    "check": "{name} wird geprüft"
+  },
+  "toolbar": {
+    "create": "Instanz erstellen",
+    "import": ".mrpack importieren",
+    "settings": "Einstellungen",
+    "root": "Launcher-Ordner",
+    "console": "Konsole",
+    "accounts": "Konten"
+  },
+  "window": {
+    "minimize": "Minimieren",
+    "maximize": "Maximieren",
+    "close": "Schließen"
+  },
+  "main": {
+    "search": "Nach Name suchen",
+    "allGroups": "Alle Gruppen",
+    "noGroup": "Ohne Gruppe",
+    "noMatches": "Nichts gefunden. Ändere Suche oder Filter.",
+    "noInstances": "Noch keine Instanzen. Klicke auf „Instanz erstellen“.",
+    "count": "Instanzen: {count}"
+  },
+  "sort": {
+    "name": "Name",
+    "lastPlayed": "Zuletzt gespielt",
+    "version": "Nach Version"
+  },
+  "action": {
+    "launch": "Spielen",
+    "running": "Läuft",
+    "edit": "Instanz bearbeiten",
+    "editShort": "Bearbeiten",
+    "icon": "Symbol ändern",
+    "clone": "Klonen",
+    "export": "Als .zip exportieren",
+    "folder": ".minecraft-Ordner"
+  },
+  "common": {
+    "delete": "Löschen",
+    "save": "Speichern",
+    "create": "Erstellen",
+    "add": "Hinzufügen",
+    "yes": "Ja",
+    "no": "Nein",
+    "loading": "Lädt…",
+    "chooseFile": "Datei wählen",
+    "nothing": "Nichts gefunden.",
+    "auto": "Automatisch"
+  },
+  "unit": {
+    "mb": "{n} MB",
+    "kb": "{n} KB",
+    "playtime": "{hours} Std. {minutes} Min."
+  },
+  "side": {
+    "select": "Wähle eine Instanz, um Aktionen zu sehen."
+  },
+  "status": {
+    "ready": "Bereit",
+    "running": "Laufend: {count}"
+  },
+  "launch": {
+    "already": "Diese Instanz läuft bereits",
+    "failed": "Start fehlgeschlagen",
+    "exitError": "Das Spiel wurde mit einem Fehler beendet. Prüfe Konsole und Absturzberichte.",
+    "exitCode": "Spiel mit Code {code} beendet"
+  },
+  "file": {
+    "images": "Bilder",
+    "modpack": "Modrinth-Modpack"
+  },
+  "clone": {
+    "progress": "Instanz wird kopiert…",
+    "done": "Instanz geklont",
+    "confirm": "Duplizieren",
+    "files": "Spieldateien kopieren (Mods, Welten, Pakete)"
+  },
+  "export": {
+    "done": "Instanz exportiert"
+  },
+  "delete": {
+    "confirmInstance": "„{name}“ samt Welten und Mods löschen? Das ist unwiderruflich.",
+    "done": "Instanz gelöscht"
+  },
+  "version": {
+    "minecraft": "Minecraft-Version",
+    "fabric": "Fabric-Loader-Version",
+    "loader": "Mod-Loader",
+    "snapshots": "Snapshots anzeigen",
+    "stable": "{version} (stabil)",
+    "noFabric": "Fabric ist für diese Version nicht verfügbar",
+    "wait": "Warte auf die Versionsliste",
+    "current": "Aktuell: Minecraft {version}, {loader} {loaderVersion}",
+    "sha": "Beim Start werden Dateien per SHA-1 geprüft, beschädigte neu geladen.",
+    "save": "Version speichern",
+    "verify": "Dateien prüfen und spielen",
+    "loaderVersion": "Loader-Version",
+    "noLoader": "Kein Loader für diese Minecraft-Version"
+  },
+  "modrinth": {
+    "search": "Modrinth durchsuchen",
+    "searching": "Suche…",
+    "find": "Suchen",
+    "install": "Installieren",
+    "packInstalled": "Modpack installiert",
+    "selectFirst": "Wähle zuerst eine Instanz auf dem Hauptbildschirm",
+    "installed": "Installiert: {files}",
+    "modPresent": "Der Mod ist bereits in der Instanz",
+    "modpacks": "Modpacks",
+    "versions": "Versionen"
+  },
+  "content": {
+    "mods": "Mods",
+    "resourcepacks": "Ressourcenpakete",
+    "shaders": "Shader",
+    "worlds": "Welten",
+    "screenshots": "Screenshots"
+  },
+  "create": {
+    "custom": "Benutzerdefiniert",
+    "importTab": ".mrpack importieren",
+    "catalog": "Modrinth-Katalog",
+    "defaultName": "Meine Instanz",
+    "optional": "Optional",
+    "done": "Instanz erstellt",
+    "ramAuto": "Empfohlener Speicher: {ram} MB (System: {total} GB)"
+  },
+  "field": {
+    "name": "Name",
+    "group": "Gruppe",
+    "notes": "Notizen",
+    "instanceName": "Instanzname",
+    "server": "Automatisch mit Server verbinden",
+    "minRam": "Min. RAM (MB)",
+    "maxRam": "Max. RAM (MB)",
+    "jvmArgs": "JVM-Argumente"
+  },
+  "import": {
+    "noFile": "Keine Datei ausgewählt",
+    "namePlaceholder": "Name aus dem Modpack",
+    "button": "Importieren",
+    "pick": "Wähle eine .mrpack-Datei",
+    "done": "Modpack importiert"
+  },
+  "console": {
+    "title": "Konsole",
+    "titleFor": "Konsole: {name}",
+    "all": "Alle",
+    "autoscroll": "Auto-Scroll",
+    "copy": "Kopieren",
+    "copied": "Log kopiert"
+  },
+  "edit": {
+    "title": "Bearbeiten: {name}",
+    "saved": "Gespeichert",
+    "openFolder": "Ordner öffnen",
+    "emptyList": "Hier ist noch nichts.",
+    "directory": "Ordner"
+  },
+  "tab": {
+    "general": "Allgemein",
+    "version": "Version",
+    "settings": "Einstellungen",
+    "logs": "Logs & Abstürze",
+    "live": "Live-Konsole",
+    "crash": "Absturzberichte",
+    "interface": "Oberfläche"
+  },
+  "crash": {
+    "view": "Ansehen"
+  },
+  "mods": {
+    "enable": "{name} aktivieren",
+    "confirmDelete": "{name} löschen?",
+    "searchInstalled": "Installierte durchsuchen",
+    "addJar": ".jar hinzufügen",
+    "added": "Mods hinzugefügt",
+    "fromModrinth": "Von Modrinth installieren"
+  },
+  "worlds": {
+    "backup": "Als .zip sichern",
+    "backupDone": "Sicherung erstellt",
+    "confirmDelete": "Welt „{name}“ löschen? Das ist unwiderruflich."
+  },
+  "override": {
+    "java": "Eigenes Java",
+    "ram": "Eigener RAM",
+    "args": "Eigene JVM-Argumente"
+  },
+  "accounts": {
+    "title": "Konten",
+    "none": "Kein Konto",
+    "active": "Aktiv",
+    "activate": "Aktivieren",
+    "refresh": "Token erneuern",
+    "refreshed": "Token erneuert",
+    "confirmDelete": "Konto {name} löschen?",
+    "empty": "Füge ein Ely.by- oder Offline-Konto hinzu.",
+    "added": "Konto hinzugefügt"
+  },
+  "account": {
+    "offline": "Offline-Konto"
+  },
+  "login": {
+    "totpHint": "Nur bei aktivierter 2FA",
+    "signIn": "Anmelden",
+    "login": "Benutzername oder E-Mail",
+    "password": "Passwort",
+    "totp": "2FA-Code",
+    "nickname": "Spielername"
+  },
+  "data": {
+    "confirmMove": "Die Launcher-Daten (Instanzen, Welten, Konten) werden in den neuen Ordner kopiert. Der alte bleibt. Danach startet der Launcher neu (bei tauri dev wird er nur geschlossen). Fortfahren?",
+    "moving": "Daten werden übertragen, Launcher nicht schließen…",
+    "exists": "Dieser Ordner enthält bereits Launcher-Daten. Öffnen? Aktuelle Daten werden nicht dorthin kopiert.",
+    "folder": "Spielordner",
+    "change": "Ordner ändern",
+    "reset": "Standard wiederherstellen"
+  },
+  "settings": {
+    "title": "Globale Einstellungen",
+    "language": "Sprache",
+    "hide": "Launcher während des Spiels ausblenden",
+    "openConsole": "Konsole beim Start öffnen",
+    "threads": "Download-Threads",
+    "accent": "Akzentfarbe",
+    "javaTab": "Standard-Java",
+    "authlibPath": "Pfad zu authlib-injector.jar",
+    "saved": "Einstellungen gespeichert"
+  },
+  "errors": {
+    "javaUnsupported": "Automatisches Java wird unter {os} ({arch}) nicht unterstützt",
+    "javaDownload": "{component} konnte nicht geladen werden: {error}",
+    "javaNotAvailable": "Mojang bietet {component} nicht für dieses System an",
+    "corruptFile": "Beschädigte Datei {path}: {error}",
+    "ramRange": "Minimaler RAM ist größer als maximaler",
+    "dataDirUnavailable": "Spielordner {path} ist nicht verfügbar. Vorerst wird der Standardordner genutzt.",
+    "absolutePath": "Ein vollständiger Pfad ist erforderlich",
+    "alreadyCurrent": "Das ist bereits der aktuelle Ordner",
+    "nestedDir": "Der neue Ordner darf nicht im aktuellen liegen (oder umgekehrt)",
+    "itemExists": "Der Ordner enthält bereits „{item}“. Wähle einen leeren Ordner",
+    "copyFailed": "{item} konnte nicht kopiert werden: {error}",
+    "closeGame": "Schließe zuerst das Spiel",
+    "incompatible": "{name} hat kein Release für Minecraft {mc} ({loader})",
+    "noUpdateSource": "Keine Update-Quelle eingerichtet",
+    "netTimeout": "The server timed out. Please try again.",
+    "netOffline": "No network connection. Check your internet.",
+    "netStatus": "The server returned error {status}.",
+    "rs0": "Username: 3–16 characters, Latin letters, digits and _ only",
+    "rs1": "Ely.by returned an incomplete response",
+    "rs2": "Ely.by account not found",
+    "rs3": "The account has no clientToken",
+    "rs4": "Account not found",
+    "rs5": "SHA-1 checksum mismatch",
+    "rs6": "Invalid path",
+    "rs7": "Failed to download {a}: {last}",
+    "rs8": "Invalid version manifest",
+    "rs9": "Version {version} not found",
+    "rs10": "The manifest has no URL",
+    "rs11": "The version has no mainClass",
+    "rs12": "No loader version selected",
+    "rs13": "No client.jar link",
+    "rs14": "No assetIndex",
+    "rs15": "No assetIndex URL",
+    "rs16": "Invalid assetIndex",
+    "rs17": "Invalid asset hash",
+    "rs18": "Invalid path",
+    "rs19": "Could not find a free folder name",
+    "rs20": "Could not find a free folder name",
+    "rs21": "Could not find a free folder name",
+    "rs22": "Unsafe name: {name}",
+    "rs23": "Unsafe path: {path}",
+    "rs24": "Instance not found",
+    "rs25": "Enter an instance name",
+    "rs26": "Select a loader version",
+    "rs27": "The name cannot be empty",
+    "rs28": "Close the game first",
+    "rs29": "The name cannot be empty",
+    "rs30": "Failed to rename folder: {x}",
+    "rs31": "PNG, JPG and WEBP are supported",
+    "rs32": "File {target} already exists",
+    "rs33": "Invalid file",
+    "rs34": "Only .jar files can be added",
+    "rs35": "Unknown content type",
+    "rs36": "Invalid file",
+    "rs37": "Only .zip files can be added",
+    "rs38": "Access to the file is denied",
+    "rs39": "Java does not start: {path}",
+    "rs40": "Version {a} needs Java {major}, but Java {b} is selected",
+    "rs41": "Add and activate an account first",
+    "rs42": "Check RAM settings: Min cannot exceed Max, and Max cannot be below 256 MB",
+    "rs43": "authlib-injector file not found: {path}",
+    "rs44": "Failed to start Java: {x}",
+    "rs45": "No stdout",
+    "rs46": "No stderr",
+    "rs47": "This instance is already launching or running",
+    "rs48": "Invalid Meta API response",
+    "rs49": "Invalid NeoForge response",
+    "rs50": "Invalid Maven name: {name}",
+    "rs51": "Vanilla has no loader",
+    "rs52": "The loader profile has no libraries",
+    "rs53": "Library without a name",
+    "rs54": "Library {name} is missing. Launch again to reinstall the loader",
+    "rs55": "The loader profile has no mainClass",
+    "rs56": "The installer ran for over 15 minutes",
+    "rs57": "The loader installer failed:\n{a}",
+    "rs58": "The installer did not create a loader version (very old Forge is not supported)",
+    "rs59": "Invalid path",
+    "rs60": "The version has no files",
+    "rs61": "File without a name",
+    "rs62": "Expected a {extension} file, got {name}",
+    "rs63": "File without a URL",
+    "rs64": "Mods require an instance with a loader",
+    "rs65": "Not an .mrpack: modrinth.index.json is missing",
+    "rs66": "Invalid path",
+    "rs67": "The files list is missing",
+    "rs68": "File without a path",
+    "rs69": "No allowed download link for {path}",
+    "rs70": "No sha1 for {path}",
+    "rs71": "The modpack has no Minecraft version",
+    "rs72": "Invalid path",
+    "rs73": "No version for Minecraft {a}",
+    "rs74": "Ely.by: two-factor code required",
+    "rs75": "Wrong login or password (or 2FA code)",
+    "rs76": "The Ely.by session expired. Remove the account and sign in again",
+    "rs77": "Too many attempts. Wait a few minutes",
+    "rs78": "Ely.by error ({status}): {kind} {msg}"
+  },
+  "onboarding": {
+    "title": "Sprache wählen",
+    "continue": "Weiter"
+  },
+  "play": {
+    "java": "Java wird geprüft…",
+    "javaDownload": "Java wird heruntergeladen…",
+    "libraries": "Bibliotheken werden geprüft…",
+    "start": "Minecraft wird gestartet…",
+    "running": "Spiel läuft",
+    "logs": "Spielprotokoll"
+  },
+  "about": {
+    "title": "Über",
+    "updates": "Nach Updates suchen",
+    "latest": "Du hast die neueste Version",
+    "newVersion": "Version {version} ist verfügbar"
+  },
+  "theme": {
+    "title": "Design wählen",
+    "label": "Thema",
+    "glass": "Glaseffekte",
+    "full": "Voll",
+    "lite": "Reduziert",
+    "off": "Aus",
+    "resetAccent": "Akzent des Themas",
+    "frost": "Winter / Frost",
+    "snow": "Schneefall",
+    "snowHint": "Der Schnee pausiert, solange das Spiel läuft oder das Fenster verborgen ist.",
+    "snowReduced": "Der Schnee ist aus, weil dein System weniger Bewegung wünscht."
+  },
+  "name": {
+    "title": "Name der Instanz",
+    "folder": "Ordner: instances/{folder}",
+    "cancel": "Abbrechen"
+  },
+  "feat": {
+    "icons": "Icons",
+    "upload": "Custom image",
+    "format": "Export format",
+    "install": "Update",
+    "release": "Auf GitHub öffnen",
+    "later": "Later"
+  }
+}

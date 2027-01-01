@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="gear-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c6d0e0" />
+      <stop offset="100%" stop-color="#6b778e" />
+    </linearGradient>
+  </defs>
+  <g fill="url(#gear-metal)">
+    <rect x="27" y="4" width="10" height="10" rx="2.5" />
+    <rect x="27" y="50" width="10" height="10" rx="2.5" />
+    <rect x="4" y="27" width="10" height="10" rx="2.5" />
+    <rect x="50" y="27" width="10" height="10" rx="2.5" />
+    <rect x="11.5" y="11.5" width="10" height="10" rx="2.5" transform="rotate(45 16.5 16.5)" />
+    <rect x="42.5" y="42.5" width="10" height="10" rx="2.5" transform="rotate(45 47.5 47.5)" />
+    <rect x="42.5" y="11.5" width="10" height="10" rx="2.5" transform="rotate(-45 47.5 16.5)" />
+    <rect x="11.5" y="42.5" width="10" height="10" rx="2.5" transform="rotate(-45 16.5 47.5)" />
+    <circle cx="32" cy="32" r="20" />
+  </g>
+  <circle cx="32" cy="32" r="10.5" fill="#181b20" />
+  <path fill="none" stroke="#e4ebf5" stroke-width="2" stroke-linecap="round" opacity="0.55" d="M20 19a17 17 0 0 1 24 0" />
+</svg>

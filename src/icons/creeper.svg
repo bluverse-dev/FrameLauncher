@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="creeper-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#69c866" />
+      <stop offset="100%" stop-color="#459646" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="11" fill="url(#creeper-bg)" />
+  <g fill="#7be078" opacity="0.45">
+    <rect x="11" y="11" width="12" height="8" rx="2.5" />
+    <rect x="42" y="14" width="10" height="7" rx="2.5" />
+    <rect x="14" y="45" width="11" height="7" rx="2.5" />
+  </g>
+  <g fill="#367538" opacity="0.45">
+    <rect x="41" y="43" width="12" height="9" rx="2.5" />
+    <rect x="10" y="28" width="8" height="9" rx="2" />
+  </g>
+  <path fill="#1a331b" d="M15 17h11v11H15zm23 0h11v11H38zM26 28h12v8H26zm-7 8h8v12h-8zm18 0h8v12h-8z" />
+  <path fill="#274a28" opacity="0.35" d="M15 17h11v2.5H15zm23 0h11v2.5H38z" />
+</svg>
