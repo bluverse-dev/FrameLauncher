@@ -43,7 +43,7 @@ Zero ads. Zero telemetry. Zero bloat.
 3. Run the installer and launch **FrameLauncher**.
 
 ### Security & Antivirus Notice
-* The official `.msi` installer is verified clean on [**VirusTotal (0/51)**](https://www.virustotal.com/gui/file/bf709b8664652c3d1f8a13577796e246d51c6f98be65be24f5d9017def060587).
+* The official `.msi` installer is verified clean on [**VirusTotal (0/62)**](https://www.virustotal.com/gui/file/a48f0641d0df78cfb6d7b8aed64202cdde72273c08e559ce3068b94b2da843b5).
 * Because the binary is not signed with a paid EV certificate yet, Windows SmartScreen may show a *"Windows protected your PC"* prompt on first run—click **More info → Run anyway** (or use the `.msi` installer).
 
 ---
